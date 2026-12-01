@@ -1,0 +1,83 @@
+[
+  {
+    "slide": "01",
+    "layout": "capa-digital",
+    "massas": 0.71,
+    "laranja": 0.3,
+    "tema_referencia": "escuro",
+    "tema_folego": "escuro",
+    "tema": 1
+  },
+  {
+    "slide": "02",
+    "layout": "foto-titulo",
+    "massas": 0.79,
+    "laranja": 0.58,
+    "tema_referencia": "foto laranja",
+    "tema_folego": "foto laranja",
+    "tema": 1
+  },
+  {
+    "slide": "03",
+    "layout": "revelacao",
+    "massas": 0.68,
+    "laranja": 0.0,
+    "tema_referencia": "claro",
+    "tema_folego": "claro",
+    "tema": 1
+  },
+  {
+    "slide": "04",
+    "layout": "celular-bolhas",
+    "massas": 0.86,
+    "laranja": 0.45,
+    "tema_referencia": "escuro",
+    "tema_folego": "escuro",
+    "tema": 1
+  },
+  {
+    "slide": "05",
+    "layout": "tecla-formula",
+    "massas": 0.63,
+    "laranja": 0.41,
+    "tema_referencia": "claro",
+    "tema_folego": "claro",
+    "tema": 1
+  },
+  {
+    "slide": "06",
+    "layout": "bolhas-numero",
+    "massas": 0.7,
+    "laranja": 0.46,
+    "tema_referencia": "escuro",
+    "tema_folego": "escuro",
+    "tema": 1
+  },
+  {
+    "slide": "07",
+    "layout": "foto-dividida",
+    "massas": 0.34,
+    "laranja": 0.54,
+    "tema_referencia": "foto laranja",
+    "tema_folego": "foto laranja",
+    "tema": 1
+  },
+  {
+    "slide": "08",
+    "layout": "malha-formula",
+    "massas": 0.6,
+    "laranja": 0.14,
+    "tema_referencia": "escuro",
+    "tema_folego": "escuro",
+    "tema": 1
+  },
+  {
+    "slide": "09",
+    "layout": "cta-garra",
+    "massas": 0.59,
+    "laranja": 0.22,
+    "tema_referencia": "claro",
+    "tema_folego": "claro",
+    "tema": 1
+  }
+]

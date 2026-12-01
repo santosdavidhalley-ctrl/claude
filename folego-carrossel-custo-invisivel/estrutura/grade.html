@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fôlego · Prancha 3×3</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  /* Prancha no mesmo formato da referência (736 × 920, 3 × 3, título em cima e assinatura embaixo) */
+  html, body { background: var(--preto); }
+  .prancha { width: 736px; height: 920px; position: relative; background: var(--preto); color: var(--gelo); }
+  .prancha h1 { position: absolute; top: 38px; font-family: var(--f-titulo); font-weight: 400; font-size: 17px; letter-spacing: 0; }
+  .prancha .e { left: 73px; } .prancha .d { right: 72px; text-align: right; }
+  .prancha .d span { color: var(--laranja); }
+  .prancha .g { position: absolute; left: 73px; top: 94px; display: grid; grid-template-columns: repeat(3, 192px); gap: 6px; }
+  .prancha .g img { width: 192px; height: 240px; display: block; }
+  .prancha p { position: absolute; bottom: 30px; left: 0; right: 0; text-align: center; font-family: var(--f-texto); font-weight: 700; font-size: 15px; letter-spacing: .16em; }
+</style>
+</head>
+<body>
+<div class="prancha">
+  <h1 class="e">VISUAL</h1><h1 class="d">CUSTO <span>INVISÍVEL</span></h1>
+  <div class="g">
+    <img src="../export/slide-01.png" alt=""><img src="../export/slide-02.png" alt=""><img src="../export/slide-03.png" alt="">
+    <img src="../export/slide-04.png" alt=""><img src="../export/slide-05.png" alt=""><img src="../export/slide-06.png" alt="">
+    <img src="../export/slide-07.png" alt=""><img src="../export/slide-08.png" alt=""><img src="../export/slide-09.png" alt="">
+  </div>
+  <p>@FOLEGO.DIGITAL</p>
+</div>
+<script>Promise.all([...document.images].map((i) => i.decode())).then(() => document.fonts.ready).then(() => { document.body.dataset.pronto = '1'; });</script>
+</body>
+</html>

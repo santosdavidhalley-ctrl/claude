@@ -1,0 +1,130 @@
+{
+  "_como_editar": "Cada slide lista suas imagens. Troque 'arquivo' para usar outra imagem (caminho a partir da pasta do projeto). x e y posicionam o canto superior esquerdo no slide de 1080 × 1350; 'largura' define o tamanho (a altura segue a proporção). 'recorte' usa só um pedaço da imagem (0 a 1). 'base' alinha pela borda de baixo. 'mistura': multiply apaga o fundo branco da foto. 'desvanecer' funde a borda de cima com o fundo.",
+  "01": {
+    "fundo": {
+      "arquivo": "assets/graficos/s01-grade-escura.svg",
+      "x": 0,
+      "y": 0,
+      "largura": 1080
+    },
+    "digital": {
+      "arquivo": "assets/graficos/s01-digital-asterisco.svg",
+      "x": 318,
+      "y": 310,
+      "largura": 446
+    }
+  },
+  "02": {
+    "foto": {
+      "arquivo": "assets/images/s02-canion-fatura.png",
+      "x": 0,
+      "y": 0,
+      "largura": 1080
+    }
+  },
+  "03": {
+    "cloche": {
+      "arquivo": "assets/images/s03-cloche-bandeja.png",
+      "recorte": {
+        "x0": 0,
+        "y0": 0,
+        "x1": 1,
+        "y1": 0.56
+      },
+      "x": 0,
+      "y": -60,
+      "largura": 1080,
+      "mistura": "multiply",
+      "filtro": "brightness(1.035)"
+    },
+    "bandeja": {
+      "arquivo": "assets/images/s03-cloche-bandeja.png",
+      "recorte": {
+        "x0": 0,
+        "y0": 0.58,
+        "x1": 1,
+        "y1": 1
+      },
+      "x": 0,
+      "y": 863,
+      "largura": 1080,
+      "mistura": "multiply",
+      "filtro": "brightness(1.035)"
+    }
+  },
+  "04": {
+    "foto": {
+      "arquivo": "assets/images/s04-mao-celular.png",
+      "x": 0,
+      "y": 170,
+      "largura": 1080,
+      "desvanecer": {
+        "topo": 240
+      }
+    }
+  },
+  "05": {
+    "foto": {
+      "arquivo": "assets/images/s05-tecla-grafite.png",
+      "x": 0,
+      "y": 70,
+      "largura": 1080,
+      "filtro": "brightness(1.1) saturate(1.04)",
+      "desvanecer": {
+        "topo": 150
+      },
+      "face_tecla": [
+        [325, 505],
+        [537.5, 462.5],
+        [622.5, 652.5],
+        [407.5, 695]
+      ]
+    }
+  },
+  "07": {
+    "foto": {
+      "arquivo": "assets/images/s07-equipe-movimento.png",
+      "x": 0,
+      "y": 0,
+      "largura": 1080
+    }
+  },
+  "08": {
+    "fundo": {
+      "arquivo": "assets/graficos/s08-malha-ondulada.svg",
+      "x": 0,
+      "y": 0,
+      "largura": 1080
+    }
+  },
+  "09": {
+    "garra": {
+      "arquivo": "assets/images/s09-garra-relogios.png",
+      "recorte": {
+        "x0": 0.575,
+        "y0": 0,
+        "x1": 0.855,
+        "y1": 0.4
+      },
+      "x": "auto",
+      "y": -5,
+      "largura": 240,
+      "mistura": "multiply",
+      "filtro": "brightness(1.035)"
+    },
+    "pilha": {
+      "arquivo": "assets/images/s09-garra-relogios.png",
+      "recorte": {
+        "x0": 0,
+        "y0": 0.725,
+        "x1": 1,
+        "y1": 1
+      },
+      "x": -50,
+      "base": 0,
+      "largura": 1180,
+      "mistura": "multiply",
+      "filtro": "brightness(1.035)"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+/* =========================================================================
+   Fôlego · carrossel "custo invisível"
+   Estrutura visual reconstruída da referência (grade de 9 posts 4:5).
+   Medidas em px no slide de 1080 × 1350 (exportado em 2x: 2160 × 2700).
+   Nenhum texto ou imagem mora aqui: eles vêm de /conteudo.
+   ========================================================================= */
+
+@font-face { font-family: 'Climate Crisis'; src: url(../assets/fonts/ClimateCrisis-latin.woff2) format('woff2'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-400.woff2) format('woff2'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-400-italic.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-700.woff2) format('woff2'); font-weight: 700; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-900.woff2) format('woff2'); font-weight: 900; font-display: block; }
+
+:root {
+  /* Identidade Fôlego (A construção da nossa marca · rodada 3) */
+  --laranja: #FF5911;
+  --preto: #1E1E1E;
+  --gelo: #F6F6F6;
+  --areia: #E5E5DA;
+  --texto-suave: #56564F;
+  --linha-clara: #E0E0D6;
+  /* derivados para fundos escuros */
+  --suave-escuro: #8E8E86;
+  --linha-escura: #333333;
+  --f-titulo: 'Climate Crisis', 'Arial Black', sans-serif;
+  --f-texto: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+  /* grade da referência */
+  --m: 76px;          /* margem lateral (7% da largura) */
+  --topo: 62px;       /* linha da faixa de rótulos */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #0d0d0d; }
+body { font-family: var(--f-texto); -webkit-font-smoothing: antialiased; }
+#palco { display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; }
+body.exportar #palco { padding: 0; gap: 0; }
+
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; isolation: isolate; }
+.slide.escuro { background: var(--preto); color: var(--gelo); }
+.slide.claro { background: var(--gelo); color: var(--preto); }
+
+/* ---------- camadas de imagem ---------- */
+.camada { position: absolute; display: block; pointer-events: none; }
+.camada img { position: absolute; display: block; max-width: none; }
+.camada.cheia { inset: 0; }
+.camada.cheia img { width: 100%; height: 100%; object-fit: cover; position: static; }
+
+/* ---------- tipografia ---------- */
+.titulo { font-family: var(--f-titulo); font-weight: 400; text-transform: uppercase; line-height: 1.04; letter-spacing: -.01em; white-space: pre; position: absolute; }
+.titulo .ln { display: block; }
+.acento { color: var(--laranja); }
+.suave { color: var(--suave-escuro); }
+.claro .suave { color: var(--texto-suave); }
+
+.rotulo { font-family: var(--f-texto); font-weight: 700; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; line-height: 1; }
+
+/* faixa de rótulos (logo à esquerda, categoria à direita) */
+.meta { position: absolute; top: var(--topo); left: var(--m); right: var(--m); height: 30px; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
+.meta.base { top: auto; bottom: var(--topo); }
+.logo { display: block; height: 26px; width: auto; }
+
+/* =========================================================================
+   01 · CAPA DIGITAL  (ref. 1: digital no visor + pergunta embaixo)
+   ========================================================================= */
+.s-capa-digital::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 50% 46%, transparent 40%, rgba(0,0,0,.45) 100%); z-index: 1; pointer-events: none; }
+.s-capa-digital .meta { z-index: 3; }
+.s-capa-digital .meta .rotulo { width: 33%; color: var(--areia); }
+.s-capa-digital .meta .rotulo:nth-child(2) { text-align: center; color: var(--laranja); }
+.s-capa-digital .meta .rotulo:nth-child(3) { text-align: right; }
+.visor { position: absolute; left: 187px; top: 270px; width: 706px; height: 675px; z-index: 2; }
+.visor i { position: absolute; width: 56px; height: 56px; border: 0 solid var(--gelo); }
+.visor i:nth-child(1) { left: 0; top: 0; border-left-width: 5px; border-top-width: 5px; }
+.visor i:nth-child(2) { right: 0; top: 0; border-right-width: 5px; border-top-width: 5px; }
+.visor i:nth-child(3) { left: 0; bottom: 0; border-left-width: 5px; border-bottom-width: 5px; }
+.visor i:nth-child(4) { right: 0; bottom: 0; border-right-width: 5px; border-bottom-width: 5px; }
+.s-capa-digital .chamada { position: absolute; left: 0; right: 0; top: 1062px; text-align: center; font-size: 42px; font-weight: 400; color: var(--gelo); z-index: 2; letter-spacing: -.005em; }
+.s-capa-digital .titulo { left: 0; right: 0; top: 1124px; text-align: center; font-size: 88px; z-index: 2; }
+
+/* =========================================================================
+   02 · FOTO + TÍTULO  (ref. 2: foto laranja cheia, título no céu)
+   ========================================================================= */
+.s-foto-titulo::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 260px; background: linear-gradient(transparent, rgba(20,6,0,.55)); z-index: 1; }
+.s-foto-titulo .titulo { left: var(--m); top: 104px; font-size: 74px; color: var(--gelo); z-index: 2; }
+.s-foto-titulo .meta .rotulo { color: var(--gelo); }
+
+/* =========================================================================
+   03 · REVELAÇÃO  (ref. 3: fundo claro com grade fina, cloche e bandeja)
+   ========================================================================= */
+.grade-fina { position: absolute; inset: 0; z-index: 0; }
+.grade-fina b { position: absolute; background: var(--linha-clara); }
+.grade-fina .v { top: 0; bottom: 0; width: 1.5px; }
+.grade-fina .h { left: 0; right: 0; height: 1.5px; }
+.grade-fina .cruz { width: 22px; height: 22px; background: none; transform: translate(-50%, -50%); }
+.grade-fina .cruz::before, .grade-fina .cruz::after { content: ''; position: absolute; background: #C9C9BE; }
+.grade-fina .cruz::before { left: 10.25px; top: 0; width: 1.5px; height: 22px; }
+.grade-fina .cruz::after { top: 10.25px; left: 0; height: 1.5px; width: 22px; }
+.s-revelacao .camada { z-index: 1; }
+.s-revelacao .titulo { left: 0; right: 0; top: 662px; text-align: center; font-size: 52px; color: var(--laranja); z-index: 2; }
+.s-revelacao .subtitulo { position: absolute; left: 0; right: 0; top: 792px; text-align: center; font-size: 27px; line-height: 1.32; color: var(--texto-suave); white-space: pre; z-index: 2; }
+.s-revelacao .meta .rotulo { color: var(--texto-suave); }
+
+/* =========================================================================
+   04 · CELULAR + BOLHAS  (ref. 4: título em degrau, mão com celular, 3 avisos)
+   ========================================================================= */
+.s-celular-bolhas { background: #070201; }
+.s-celular-bolhas .colunas { position: absolute; inset: 0; z-index: 1; background:
+  linear-gradient(90deg, transparent 75px, rgba(255,255,255,.06) 75px 76.5px, transparent 76.5px 1003px, rgba(255,255,255,.06) 1003px 1004.5px, transparent 1004.5px); }
+.s-celular-bolhas .meta .rotulo { color: var(--laranja); }
+.s-celular-bolhas .titulo { font-size: 60px; z-index: 3; }
+.s-celular-bolhas .t1 { left: 166px; top: 300px; color: var(--laranja); }
+.s-celular-bolhas .t2 { left: 256px; top: 372px; color: var(--gelo); }
+.bolha { position: absolute; width: 500px; min-height: 106px; padding: 20px 76px 20px 22px; border-radius: 16px; display: flex; align-items: center; gap: 18px; z-index: 4; box-shadow: 0 24px 48px rgba(0,0,0,.4); }
+.bolha .ico { flex: none; width: 62px; height: 62px; border-radius: 14px; display: grid; place-items: center; }
+.bolha .ico svg { width: 34px; height: 34px; }
+.bolha p { font-size: 24px; line-height: 1.26; white-space: pre; flex: 1; }
+.bolha .tempo { position: absolute; top: 18px; right: 20px; font-weight: 900; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }
+.bolha.escura { background: rgba(30,30,30,.94); color: var(--gelo); border: 1px solid rgba(255,255,255,.08); }
+.bolha.escura .ico { background: var(--laranja); color: var(--preto); }
+.bolha.escura .tempo { color: var(--laranja); }
+.bolha.laranja { background: var(--laranja); color: var(--preto); }
+.bolha.laranja .ico { background: var(--preto); color: var(--laranja); }
+.bolha.clara { background: var(--gelo); color: var(--preto); }
+.bolha.clara .ico { background: var(--areia); color: var(--laranja); }
+.bolha.clara .tempo { color: var(--laranja); }
+.s-celular-bolhas .b1 { left: 462px; top: 562px; }
+.s-celular-bolhas .b2 { left: 141px; top: 780px; }
+.s-celular-bolhas .b3 { left: 504px; top: 984px; }
+
+/* =========================================================================
+   05 · TECLA + FÓRMULA  (ref. 5: pergunta no topo, tecla 3D, nota laranja)
+   ========================================================================= */
+.s-tecla-formula .meta .rotulo { color: var(--laranja); }
+.s-tecla-formula .titulo { left: 0; right: 0; top: 232px; text-align: center; font-size: 54px; color: var(--preto); z-index: 3; }
+.rotulo-tecla { position: absolute; left: 0; top: 0; width: 400px; height: 300px; transform-origin: 0 0; display: grid; place-items: center; font-family: var(--f-titulo); font-size: 112px; color: rgba(255,255,255,.95); text-shadow: 0 2px 0 rgba(160,40,0,.25); z-index: 2; letter-spacing: -.02em; }
+.s-tecla-formula .formula { position: absolute; left: 0; right: 0; top: 1168px; text-align: center; font-size: 31px; font-weight: 900; line-height: 1.3; color: var(--laranja); white-space: pre; z-index: 3; }
+
+/* =========================================================================
+   06 · BOLHAS + NÚMERO  (ref. 6: moldura fina, número laranja, 2 mensagens)
+   ========================================================================= */
+.s-bolhas-numero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 104% 106%, rgba(255,89,17,.95) 0, rgba(255,89,17,.45) 16%, rgba(255,89,17,.12) 32%, transparent 46%); z-index: 0; }
+.moldura { position: absolute; inset: 0; z-index: 1; }
+.moldura b { position: absolute; background: var(--linha-escura); }
+.moldura .h { left: 0; right: 0; height: 1.5px; background: linear-gradient(90deg, var(--linha-escura) calc(50% - 170px), transparent calc(50% - 170px) calc(50% + 170px), var(--linha-escura) calc(50% + 170px)); }
+.moldura .v { top: 0; bottom: 0; width: 1.5px; }
+.moldura .ponto { width: 8px; height: 8px; border-radius: 50%; background: #5A5A55; transform: translate(-50%, -50%); }
+.s-bolhas-numero .meta { top: 126px; justify-content: center; gap: 16px; }
+.s-bolhas-numero .meta .logo { height: 22px; }
+.s-bolhas-numero .meta .rotulo { color: var(--laranja); }
+.s-bolhas-numero .titulo { left: 0; right: 0; top: 400px; text-align: center; font-size: 50px; z-index: 3; color: var(--gelo); }
+.msg { position: absolute; padding: 26px 34px 38px; border-radius: 30px; z-index: 3; }
+.msg p { font-size: 31px; line-height: 1.25; white-space: pre; }
+.msg .hora { position: absolute; right: 28px; bottom: 14px; font-size: 16px; letter-spacing: .02em; }
+.msg::after { content: ''; position: absolute; right: -14px; bottom: 0; width: 34px; height: 30px; background: inherit; clip-path: polygon(0 0, 100% 100%, 0 100%); }
+.msg.cinza { background: #2E2E2E; color: var(--gelo); }
+.msg.cinza .hora { color: #8E8E86; }
+.msg.laranja { background: var(--laranja); color: var(--preto); }
+.msg.laranja .hora { color: rgba(30,30,30,.6); }
+.s-bolhas-numero .m1 { left: 196px; top: 610px; transform: rotate(-3deg); }
+.s-bolhas-numero .m2 { left: 296px; top: 812px; transform: rotate(2.5deg); }
+.s-bolhas-numero .rodape { position: absolute; left: 0; right: 0; top: 1196px; text-align: center; font-size: 19px; color: var(--suave-escuro); z-index: 3; letter-spacing: .02em; }
+
+/* =========================================================================
+   07 · FOTO DIVIDIDA  (ref. 7: título no topo à esquerda e na base à direita)
+   ========================================================================= */
+.s-foto-dividida::after { content: ''; position: absolute; inset: 0; z-index: 1;
+  background: radial-gradient(ellipse 46% 34% at 50% 44%, rgba(255,150,70,.32), transparent 72%),
+              linear-gradient(rgba(40,10,0,.3), transparent 26%, transparent 58%, rgba(34,9,0,.62) 86%, rgba(30,8,0,.72)); }
+.s-foto-dividida .meta .rotulo { color: var(--gelo); }
+.s-foto-dividida .titulo { font-size: 76px; color: var(--gelo); z-index: 2; }
+.s-foto-dividida .topo { left: var(--m); top: 226px; }
+.s-foto-dividida .base { right: var(--m); top: 1040px; text-align: right; }
+
+/* =========================================================================
+   08 · MALHA + FÓRMULA  (ref. 8: malha ondulada, título no topo, 4 marcas na base)
+   ========================================================================= */
+.s-malha-formula .titulo { left: var(--m); top: 98px; font-size: 74px; z-index: 2; }
+.s-malha-formula .instrucao { position: absolute; left: var(--m); top: 986px; font-size: 27px; color: var(--areia); z-index: 2; }
+.campos { position: absolute; left: var(--m); right: var(--m); top: 1050px; display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; column-gap: 20px; align-items: start; z-index: 2; }
+.campo { display: flex; flex-direction: column; align-items: flex-start; }
+.campo .ico { width: 104px; height: 104px; padding: 20px; border-radius: 24px; background: var(--laranja); color: var(--preto); }
+.campo .ico svg { width: 100%; height: 100%; stroke-width: 3.8; }
+.campo .valor { margin-top: 14px; width: 100%; height: 60px; border-bottom: 3px solid var(--gelo); display: flex; align-items: flex-end; gap: 8px; padding-bottom: 6px; }
+.campo .valor .pre { font-weight: 700; font-size: 22px; color: var(--suave-escuro); padding-bottom: 4px; }
+.campo .valor .num { font-family: var(--f-titulo); font-size: 44px; line-height: 1; color: var(--laranja); }
+.campo .nome { margin-top: 14px; font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--areia); white-space: nowrap; }
+.campos .vezes { font-family: var(--f-titulo); font-size: 34px; color: var(--areia); margin-top: 136px; }
+
+/* =========================================================================
+   09 · CTA GARRA  (ref. 9: título em 3 linhas com objeto no vão, botão redondo)
+   ========================================================================= */
+.s-cta-garra .meta .rotulo { color: var(--texto-suave); }
+.s-cta-garra .titulo { font-size: 68px; z-index: 2; color: var(--preto); }
+.s-cta-garra .l1e { left: var(--m); top: 300px; }
+.s-cta-garra .l1d { right: var(--m); top: 300px; text-align: right; }
+.s-cta-garra .l2 { left: var(--m); top: 380px; color: var(--laranja); }
+.s-cta-garra .l3 { right: var(--m); top: 460px; text-align: right; }
+.s-cta-garra .nota { position: absolute; top: 544px; font-size: 25px; color: var(--texto-suave); z-index: 2; }
+.s-cta-garra .camada { z-index: 3; }
+.s-cta-garra .camada.pilha { z-index: 1; }
+.s-cta-garra .texto { position: absolute; top: 790px; width: 330px; font-size: 24px; line-height: 1.32; color: var(--texto-suave); z-index: 2; }
+.s-cta-garra .botao { position: absolute; left: 926px; top: 796px; width: 78px; height: 78px; border-radius: 50%; background: var(--laranja); color: var(--gelo); display: grid; place-items: center; z-index: 2; }
+.s-cta-garra .botao svg { width: 34px; height: 34px; }

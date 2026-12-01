@@ -1,0 +1,160 @@
+{
+  "gerado_em": "2026-12-01T00:19:50.734Z",
+  "escala": 2,
+  "tamanho_px": "2160×2700",
+  "slides": [
+    {
+      "arquivo": "export/slide-01.png",
+      "id": "01",
+      "layout": "capa-digital",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "graficos/s01-grade-escura.svg",
+          "ok": true,
+          "px": "1080×1350"
+        },
+        {
+          "arquivo": "graficos/s01-digital-asterisco.svg",
+          "ok": true,
+          "px": "600×820"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-02.png",
+      "id": "02",
+      "layout": "foto-titulo",
+      "avisos": [],
+      "menor_distancia_borda_px": 69,
+      "imagens": [
+        {
+          "arquivo": "images/s02-canion-fatura.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-03.png",
+      "id": "03",
+      "layout": "revelacao",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "images/s03-cloche-bandeja.png",
+          "ok": true,
+          "px": "1024×1280"
+        },
+        {
+          "arquivo": "images/s03-cloche-bandeja.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-04.png",
+      "id": "04",
+      "layout": "celular-bolhas",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "images/s04-mao-celular.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-05.png",
+      "id": "05",
+      "layout": "tecla-formula",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "images/s05-tecla-grafite.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-06.png",
+      "id": "06",
+      "layout": "bolhas-numero",
+      "avisos": [],
+      "menor_distancia_borda_px": 128,
+      "imagens": [],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-07.png",
+      "id": "07",
+      "layout": "foto-dividida",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "images/s07-equipe-movimento.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-08.png",
+      "id": "08",
+      "layout": "malha-formula",
+      "avisos": [],
+      "menor_distancia_borda_px": 76,
+      "imagens": [
+        {
+          "arquivo": "graficos/s08-malha-ondulada.svg",
+          "ok": true,
+          "px": "1080×1350"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    },
+    {
+      "arquivo": "export/slide-09.png",
+      "id": "09",
+      "layout": "cta-garra",
+      "avisos": [],
+      "menor_distancia_borda_px": 68,
+      "imagens": [
+        {
+          "arquivo": "images/s09-garra-relogios.png",
+          "ok": true,
+          "px": "1024×1280"
+        },
+        {
+          "arquivo": "images/s09-garra-relogios.png",
+          "ok": true,
+          "px": "1024×1280"
+        }
+      ],
+      "fontes": true,
+      "gerais": []
+    }
+  ]
+}

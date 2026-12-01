@@ -1,0 +1,129 @@
+{
+  "_como_editar": "Troque só os textos entre aspas. \\n quebra a linha. *palavra* pinta de laranja. ~palavra~ deixa em cinza. Títulos longos demais encolhem sozinhos até 70% do tamanho; acima disso, encurte o texto.",
+  "marca": {
+    "instagram": "@folego.digital"
+  },
+  "slides": [
+    {
+      "id": "01",
+      "layout": "capa-digital",
+      "rotulos": ["manual", "invisível", "caro"],
+      "chamada": "seu processo manual tem",
+      "titulo": "*CUSTO ZERO?*"
+    },
+    {
+      "id": "02",
+      "layout": "foto-titulo",
+      "rotulo": "custo invisível",
+      "titulo": "NÃO TEM.\nELE SÓ NÃO\nAPARECE NA\nFATURA."
+    },
+    {
+      "id": "03",
+      "layout": "revelacao",
+      "rotulo": "onde ele está",
+      "titulo": "O CUSTO VEM\nSERVIDO EM HORAS",
+      "subtitulo": "Nenhum boleto chega. Mas toda semana alguém\nda sua equipe paga essa conta com tempo."
+    },
+    {
+      "id": "04",
+      "layout": "celular-bolhas",
+      "rotulo": "a repetição",
+      "linha1": "É RAPIDINHO.",
+      "linha2": "MAS É TODO DIA.",
+      "bolhas": [
+        {
+          "estilo": "escura",
+          "icone": "planilha",
+          "texto": "Copiar pedido do WhatsApp\npara a planilha",
+          "tempo": "8 min"
+        },
+        {
+          "estilo": "laranja",
+          "icone": "comprovante",
+          "texto": "Conferir comprovante de Pix,\num por um",
+          "tempo": "5 min"
+        },
+        {
+          "estilo": "clara",
+          "icone": "repetir",
+          "texto": "Mandar o mesmo orçamento\npela quarta vez hoje",
+          "tempo": "6 min"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "layout": "tecla-formula",
+      "rotulo": "a fórmula",
+      "titulo": "A FÓRMULA DO\n*CUSTO INVISÍVEL*",
+      "tecla": "×52",
+      "formula": "(tempo da tarefa × vezes por semana\n× valor da hora × 52 semanas)"
+    },
+    {
+      "id": "06",
+      "layout": "bolhas-numero",
+      "rotulo": "exemplo",
+      "titulo": "UMA TAREFA ~DE 20 MIN~\n~CUSTA~ *R$ 13.000/ANO*",
+      "bolhas": [
+        {
+          "estilo": "cinza",
+          "texto": "20 min × 30 vezes por semana\n= 10 horas por semana",
+          "hora": "seg 09:12"
+        },
+        {
+          "estilo": "laranja",
+          "texto": "10 h × R$ 25 × 52 semanas\n= R$ 13.000 por ano",
+          "hora": "seg 09:13"
+        }
+      ],
+      "rodape": "exemplo hipotético"
+    },
+    {
+      "id": "07",
+      "layout": "foto-dividida",
+      "rotulo": "a escala",
+      "titulo_topo": "E ISSO É\nUMA TAREFA.",
+      "titulo_base": "QUANTAS SUA\nEQUIPE REPETE?"
+    },
+    {
+      "id": "08",
+      "layout": "malha-formula",
+      "titulo": "SUA TAREFA\n*×* 52 SEMANAS",
+      "instrucao": "Escolha uma tarefa que se repete. Preencha:",
+      "campos": [
+        {
+          "icone": "relogio",
+          "rotulo": "minutos por vez",
+          "valor": ""
+        },
+        {
+          "icone": "repetir",
+          "rotulo": "vezes por semana",
+          "valor": ""
+        },
+        {
+          "icone": "dinheiro",
+          "rotulo": "valor da hora",
+          "prefixo": "R$",
+          "valor": ""
+        },
+        {
+          "icone": "calendario",
+          "rotulo": "semanas no ano",
+          "valor": "52"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "layout": "cta-garra",
+      "rotulo": "próximo passo",
+      "linha1_esquerda": "FEZ A",
+      "linha1_direita": "CONTA?",
+      "linha2": "MANDA",
+      "linha3": "O NÚMERO",
+      "nota": "(no direct da @folego.digital)",
+      "texto": "Ganhe fôlego: a gente mostra o que dá para automatizar na sua rotina."
+    }
+  ]
+}
