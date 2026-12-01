@@ -1,0 +1,71 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · [tarja] · **negrito**. Os slides 07 e 08 formam um painel contínuo: os textos dos dois ficam no 07.",
+  "titulo_prancha": "VOCÊ TEM 2 SEGUNDOS",
+  "arroba": "@folego.digital",
+  "slides": [
+    {
+      "id": "01",
+      "layout": "capa",
+      "tarjas": ["VOCÊ TEM", "2 SEGUNDOS."],
+      "palavra": "PARE",
+      "texto": "6 regras para o seu post fazer\nalguém parar de rolar o feed."
+    },
+    {
+      "id": "02",
+      "layout": "claro-figura",
+      "titulo": "A FRASE\n*VEM ANTES*",
+      "texto": "Regra 01: comece pelo que a pessoa\nganha, não pelo seu logo.",
+      "fundo": "PRIMEIRO\nA FRASE"
+    },
+    {
+      "id": "03",
+      "layout": "escuro-figura",
+      "titulo": "UM POST,\nUM\nASSUNTO.",
+      "texto": "Regra 02: quem tenta dizer\ntudo não diz nada."
+    },
+    {
+      "id": "04",
+      "layout": "palavra-cortada",
+      "palavra": "FEED",
+      "titulo": "[IMAGEM QUE]\n[CONTA A HISTÓRIA]",
+      "texto": "Regra 03: a foto precisa explicar\no post sem a legenda.",
+      "vertical": "FÔLEGO · CONTEÚDO"
+    },
+    {
+      "id": "05",
+      "layout": "estatua",
+      "pequeno": "Regra 04: o poder do",
+      "palavra": "CONTRASTE",
+      "pilula": "fundo escuro · letra clara",
+      "texto": "Cor e tamanho dizem\no que ler primeiro."
+    },
+    {
+      "id": "06",
+      "layout": "coroa",
+      "palavra": "ROSTO",
+      "titulo": "GENTE\nCOMPRA DE\n*GENTE.*",
+      "texto": "Regra 05: rosto e voz reais\ncriam confiança mais rápido."
+    },
+    {
+      "id": "07",
+      "layout": "painel",
+      "lado": "esquerda",
+      "esquerda": {
+        "titulo": "CONTEÚDO\nQUE PARA,\nNÃO *PASSA.*",
+        "texto": "Regra 06: termine sempre\ncom o próximo passo."
+      },
+      "direita": {
+        "pequeno": "Salvar, comentar, chamar no direct\nou clicar no link da bio.",
+        "titulo": "TODO POST\nPEDE UMA\nAÇÃO."
+      }
+    },
+    {"id": "08", "layout": "painel", "lado": "direita", "usa": "07"},
+    {
+      "id": "09",
+      "layout": "final",
+      "titulo": "SEU PERFIL\nPARA O SCROLL\nOU *É PULADO?*",
+      "texto": "A gente analisa seu perfil de graça\ne mostra o que mudar primeiro.",
+      "pilula": "Análise grátis · link na bio"
+    }
+  ]
+}

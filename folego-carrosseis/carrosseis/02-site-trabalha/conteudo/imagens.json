@@ -1,0 +1,66 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. x, y, largura em px no slide (1080 × 1350). recorte (0 a 1), base, mistura, filtro, desvanecer.",
+  "01": {"foto": {"arquivo": "imagens/s01-xadrez.jpg", "x": 300, "y": 330, "largura": 860}},
+  "02": {
+    "foto": {
+      "arquivo": "imagens/s02-notebook-pedra.jpg",
+      "x": 160,
+      "y": 470,
+      "largura": 960,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12)",
+      "quad_tela": [[78, 253], [436, 251], [480, 511], [113, 546]]
+    }
+  },
+  "03": {"foto": {"arquivo": "imagens/s03-megafone.jpg", "x": 220, "y": 470, "largura": 900}},
+  "04": {
+    "foto": {
+      "arquivo": "imagens/s04-quebra-cabeca.jpg",
+      "x": 320,
+      "y": 360,
+      "largura": 860,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12)"
+    }
+  },
+  "05": {"foto": {"arquivo": "imagens/s05-painel.jpg", "x": 120, "y": 420, "largura": 960}},
+  "06": {
+    "sentado": {
+      "arquivo": "imagens/s06-pessoas.jpg",
+      "recorte": {"x0": 0.1, "y0": 0.05, "x1": 0.52, "y1": 0.42},
+      "x": 330,
+      "y": 172,
+      "largura": 300,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12) contrast(1.05)"
+    },
+    "apontando": {
+      "arquivo": "imagens/s06-pessoas.jpg",
+      "recorte": {"x0": 0.5, "y0": 0.33, "x1": 0.98, "y1": 0.92},
+      "x": 790,
+      "y": 760,
+      "largura": 300,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12) contrast(1.05)"
+    }
+  },
+  "07": {
+    "foto": {
+      "arquivo": "imagens/s07-capuz-cartao.jpg",
+      "x": 60,
+      "y": 520,
+      "largura": 1020,
+      "tela": {"x": 236, "y": 330, "w": 276, "h": 182}
+    }
+  },
+  "08": {
+    "foto": {
+      "arquivo": "imagens/s08-astronauta.jpg",
+      "x": 200,
+      "y": 420,
+      "largura": 900,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12)"
+    }
+  }
+}

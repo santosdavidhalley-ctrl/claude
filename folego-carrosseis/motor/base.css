@@ -1,0 +1,95 @@
+/* =========================================================================
+   Fôlego · motor dos carrosséis
+   Tokens da marca e componentes comuns. Cada carrossel tem o seu
+   estrutura/estilos.css com a composição específica de cada slide.
+   Slide: 1080 × 1350 (4:5), exportado em 2160 × 2700.
+   ========================================================================= */
+
+@font-face { font-family: 'Climate Crisis'; src: url(../assets/fonts/ClimateCrisis-latin.woff2) format('woff2'); font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-400.woff2) format('woff2'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-400-italic.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-700.woff2) format('woff2'); font-weight: 700; font-display: block; }
+@font-face { font-family: 'Lato'; src: url(../assets/fonts/Lato-900.woff2) format('woff2'); font-weight: 900; font-display: block; }
+
+:root {
+  --laranja: #FF5911;
+  --laranja-escuro: #C93A00;
+  --preto: #1E1E1E;          /* preto da marca: textos e detalhes */
+  --fundo-escuro: #000000;   /* fundo dos slides escuros */
+  --gelo: #F6F6F6;
+  --areia: #E5E5DA;
+  --cinza: #56564F;          /* texto de apoio no claro */
+  --cinza-escuro: #9A9A92;   /* texto de apoio no escuro */
+  --linha-clara: #E0E0D6;
+  --linha-escura: #222222;
+  --f-titulo: 'Climate Crisis', 'Arial Black', sans-serif;
+  --f-texto: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+  --m: 76px;                 /* margem lateral */
+  --topo: 62px;              /* faixa da marca */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #111; }
+body { font-family: var(--f-texto); -webkit-font-smoothing: antialiased; }
+#palco { display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; }
+body.exportar #palco { padding: 0; gap: 0; }
+
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; isolation: isolate; }
+.slide.escuro { background: var(--fundo-escuro); color: var(--gelo); }
+.slide.claro { background: var(--gelo); color: var(--preto); }
+.slide.laranja { background: var(--laranja); color: var(--preto); }
+
+/* ---------- imagens ---------- */
+.camada { position: absolute; display: block; pointer-events: none; }
+.camada img { position: absolute; display: block; max-width: none; }
+.camada.cheia { inset: 0; }
+.camada.cheia img { position: static; width: 100%; height: 100%; object-fit: cover; }
+/* conteúdo sobre a imagem, em px da imagem original (--x --y --w --h) */
+.sobre-imagem { position: absolute; left: calc((var(--x) - var(--ox, 0)) * var(--k, 1) * 1px); top: calc((var(--y) - var(--oy, 0)) * var(--k, 1) * 1px); width: calc(var(--w) * var(--k, 1) * 1px); height: calc(var(--h) * var(--k, 1) * 1px); }
+.rotulo-quad { position: absolute; left: 0; top: 0; width: 400px; height: 300px; transform-origin: 0 0; display: grid; place-items: center; text-align: center; }
+
+/* ---------- tipografia ---------- */
+.titulo { position: absolute; font-family: var(--f-titulo); font-weight: 400; text-transform: uppercase; line-height: 1.04; letter-spacing: -.01em; white-space: pre; z-index: 4; }
+.titulo .ln { display: block; }
+.acento { color: var(--laranja); }
+.suave { color: var(--cinza-escuro); }
+.claro .suave { color: var(--cinza); }
+/* [texto] → tarja laranja; {texto} → letra vazada */
+.tarja { background: var(--laranja); color: var(--preto); padding: 0 .12em; margin: 0 -.04em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.laranja .tarja { background: var(--preto); color: var(--laranja); }
+.circulado { border: .06em solid currentColor; border-radius: 999px; padding: 0 .28em; margin: 0 -.06em; }
+.contorno { color: transparent; -webkit-text-stroke: .028em currentColor; }
+.escuro .contorno { -webkit-text-stroke-color: var(--gelo); }
+.claro .contorno { -webkit-text-stroke-color: var(--preto); }
+
+.texto { position: absolute; font-size: 27px; line-height: 1.34; white-space: pre-line; z-index: 4; }
+.escuro .texto { color: var(--areia); }
+.claro .texto { color: var(--cinza); }
+.texto b { font-weight: 900; }
+.escuro .texto b, .claro .texto b { color: var(--laranja); }
+
+.rotulo { font-weight: 700; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; line-height: 1; }
+.numero { position: absolute; font-family: var(--f-titulo); color: var(--laranja); line-height: .9; z-index: 4; }
+
+/* ---------- faixa da marca ---------- */
+.meta { position: absolute; top: var(--topo); left: var(--m); right: var(--m); height: 30px; display: flex; align-items: center; justify-content: space-between; z-index: 8; }
+.meta.base { top: auto; bottom: var(--topo); }
+.meta.centro { justify-content: center; }
+.logo { display: block; height: 26px; width: auto; }
+.escuro .meta .rotulo { color: var(--areia); }
+.claro .meta .rotulo { color: var(--cinza); }
+
+/* ---------- ações ---------- */
+.seta { position: absolute; width: 84px; height: 84px; border-radius: 50%; background: var(--laranja); color: var(--preto); display: grid; place-items: center; z-index: 6; }
+.seta svg { width: 38px; height: 38px; stroke-width: 4; }
+.pilula { position: absolute; display: inline-flex; align-items: center; gap: 12px; height: 64px; padding: 0 30px; border-radius: 999px; font-weight: 900; font-size: 22px; letter-spacing: .02em; white-space: nowrap; z-index: 6; background: var(--laranja); color: var(--preto); }
+.pilula svg { width: 26px; height: 26px; stroke-width: 4; }
+.pilula.escura { background: var(--preto); color: var(--gelo); border: 2px solid #3a3a3a; }
+.pilula.clara { background: var(--gelo); color: var(--preto); }
+.pilula.contorno-p { background: transparent; color: inherit; border: 3px solid currentColor; }
+.pilula.pequena { height: 50px; padding: 0 22px; font-size: 18px; }
+
+/* ---------- fundos comuns ---------- */
+.fundo-grade { position: absolute; inset: 0; z-index: 0; background-image: linear-gradient(var(--linha-escura) 1.5px, transparent 1.5px), linear-gradient(90deg, var(--linha-escura) 1.5px, transparent 1.5px); background-size: 90px 90px; background-position: -1px -1px; }
+.claro .fundo-grade { background-image: linear-gradient(var(--linha-clara) 1.5px, transparent 1.5px), linear-gradient(90deg, var(--linha-clara) 1.5px, transparent 1.5px); }
+.brilho { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,89,17,.85) 0, rgba(255,89,17,.35) 32%, rgba(255,89,17,0) 68%); z-index: 1; pointer-events: none; }

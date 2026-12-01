@@ -1,0 +1,28 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel (ou assets/...). x, y, largura em px no slide (1080 × 1350).",
+  "01": {
+    "marca": {"arquivo": "assets/brand/folego-wordmark-borrifado-laranja.svg", "x": -200, "y": 360, "largura": 1500},
+    "notebook": {
+      "arquivo": "imagens/s01-notebook-recorte.png",
+      "x": 300,
+      "y": 430,
+      "largura": 760,
+      "girar": -6,
+      "quad_tela": [[66, 276], [484, 238], [514, 541], [94, 590]]
+    }
+  },
+  "03": {
+    "marca": {"arquivo": "assets/brand/folego-wordmark-borrifado-laranja.svg", "x": -340, "y": 420, "largura": 1800},
+    "cabeca": {"arquivo": "imagens/s03-cabeca-holografica-recorte.png", "x": 330, "y": 300, "largura": 560}
+  },
+  "04": {
+    "foto": {"arquivo": "imagens/s04-cabeca-led.jpg", "x": -60, "y": 480, "largura": 820, "mistura": "lighten"}
+  },
+  "05": {
+    "foto": {"arquivo": "imagens/s05-figura-flutuando-recorte.png", "x": 610, "y": 470, "largura": 480, "girar": -8}
+  },
+  "06": {
+    "foto": {"arquivo": "imagens/s06-silhueta.jpg", "x": 60, "y": 420, "largura": 900, "desvanecer": {"topo": 100}}
+  },
+  "08": {"foto": {"arquivo": "imagens/s08-cabeca-silencio.jpg", "x": 0, "y": 60, "largura": 1080}}
+}

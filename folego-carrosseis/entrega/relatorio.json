@@ -1,0 +1,1616 @@
+{
+  "01-ia-concorrente": {
+    "gerado_em": "2026-12-01T12:33:47.696Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-01.jpg",
+        "id": "01",
+        "layout": "capa",
+        "avisos": [],
+        "menor_distancia_borda_px": 150,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s01-robo-multidao.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-02.jpg",
+        "id": "02",
+        "layout": "notebook",
+        "avisos": [],
+        "menor_distancia_borda_px": 120,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s02-notebook-rocha.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-03.jpg",
+        "id": "03",
+        "layout": "cena",
+        "avisos": [],
+        "menor_distancia_borda_px": 110,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s03-robo-tv.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-04.jpg",
+        "id": "04",
+        "layout": "cena",
+        "avisos": [],
+        "menor_distancia_borda_px": 130,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s04-foguete.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-05.jpg",
+        "id": "05",
+        "layout": "cena",
+        "avisos": [],
+        "menor_distancia_borda_px": 130,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s05-capuz-monitores.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-06.jpg",
+        "id": "06",
+        "layout": "feixe",
+        "avisos": [],
+        "menor_distancia_borda_px": 130,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s06-vulcao-luz.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-07.jpg",
+        "id": "07",
+        "layout": "visor",
+        "avisos": [],
+        "menor_distancia_borda_px": 130,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s07-oculos-vr.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-08.jpg",
+        "id": "08",
+        "layout": "cena",
+        "avisos": [],
+        "menor_distancia_borda_px": 130,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s08-montanha-bandeira.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/01-ia-concorrente/carrossel-01_slide-09.jpg",
+        "id": "09",
+        "layout": "final",
+        "avisos": [],
+        "menor_distancia_borda_px": 150,
+        "imagens": [
+          {
+            "arquivo": "01-ia-concorrente/imagens/s01-robo-multidao.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "02-site-trabalha": {
+    "gerado_em": "2026-12-01T12:33:52.164Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-01.jpg",
+        "id": "01",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s01-xadrez.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-02.jpg",
+        "id": "02",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 63,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s02-notebook-pedra.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-03.jpg",
+        "id": "03",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 63,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s03-megafone.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-04.jpg",
+        "id": "04",
+        "layout": "gigante",
+        "avisos": [],
+        "menor_distancia_borda_px": 65,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s04-quebra-cabeca.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-05.jpg",
+        "id": "05",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 63,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s05-painel.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-06.jpg",
+        "id": "06",
+        "layout": "letra",
+        "avisos": [],
+        "menor_distancia_borda_px": 63,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s06-pessoas.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "02-site-trabalha/imagens/s06-pessoas.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-07.jpg",
+        "id": "07",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s07-capuz-cartao.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-08.jpg",
+        "id": "08",
+        "layout": "padrao",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "02-site-trabalha/imagens/s08-astronauta.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/02-site-trabalha/carrossel-02_slide-09.jpg",
+        "id": "09",
+        "layout": "final",
+        "avisos": [],
+        "menor_distancia_borda_px": 63,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "03-instagram-vende": {
+    "gerado_em": "2026-12-01T12:33:56.321Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-01.jpg",
+        "id": "01",
+        "layout": "estrelas",
+        "avisos": [],
+        "menor_distancia_borda_px": 88,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s01-mago.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-02.jpg",
+        "id": "02",
+        "layout": "erros",
+        "avisos": [],
+        "menor_distancia_borda_px": 64,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-03.jpg",
+        "id": "03",
+        "layout": "monitor",
+        "avisos": [],
+        "menor_distancia_borda_px": 234,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s03-monitor-crt.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-04.jpg",
+        "id": "04",
+        "layout": "sobreposto",
+        "avisos": [],
+        "menor_distancia_borda_px": 97,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-05.jpg",
+        "id": "05",
+        "layout": "cena-escura",
+        "avisos": [],
+        "menor_distancia_borda_px": 94,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s05-ruinas.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-06.jpg",
+        "id": "06",
+        "layout": "cena-escura",
+        "avisos": [],
+        "menor_distancia_borda_px": 150,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s06-controle.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-07.jpg",
+        "id": "07",
+        "layout": "peca",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s07-bispo-peao.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-08.jpg",
+        "id": "08",
+        "layout": "panorama",
+        "avisos": [],
+        "menor_distancia_borda_px": 110,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s08-cavalo.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "03-instagram-vende/imagens/s09-camera.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/03-instagram-vende/carrossel-03_slide-09.jpg",
+        "id": "09",
+        "layout": "panorama",
+        "avisos": [],
+        "menor_distancia_borda_px": 93,
+        "imagens": [
+          {
+            "arquivo": "03-instagram-vende/imagens/s08-cavalo.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "03-instagram-vende/imagens/s09-camera.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "04-iceberg-marketing": {
+    "gerado_em": "2026-12-01T12:34:00.515Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-01.jpg",
+        "id": "01",
+        "layout": "iceberg",
+        "avisos": [],
+        "menor_distancia_borda_px": 55,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s01-iceberg.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-02.jpg",
+        "id": "02",
+        "layout": "grade",
+        "avisos": [],
+        "menor_distancia_borda_px": 64,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-03.jpg",
+        "id": "03",
+        "layout": "objeto",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s03-boca-megafone-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-04.jpg",
+        "id": "04",
+        "layout": "objeto",
+        "avisos": [],
+        "menor_distancia_borda_px": 64,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s04-alvo-dardos-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-05.jpg",
+        "id": "05",
+        "layout": "listras",
+        "avisos": [],
+        "menor_distancia_borda_px": 64,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s05-mao-aneis.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-06.jpg",
+        "id": "06",
+        "layout": "celular",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-07.jpg",
+        "id": "07",
+        "layout": "estatua",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s07-estatua-vendada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-08.jpg",
+        "id": "08",
+        "layout": "lista",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/04-iceberg-marketing/carrossel-04_slide-09.jpg",
+        "id": "09",
+        "layout": "pessoa",
+        "avisos": [],
+        "menor_distancia_borda_px": 75,
+        "imagens": [
+          {
+            "arquivo": "04-iceberg-marketing/imagens/s09-pessoa-celular.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "05-site-rapido": {
+    "gerado_em": "2026-12-01T12:34:05.484Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-01.jpg",
+        "id": "01",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-02.jpg",
+        "id": "02",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-03.jpg",
+        "id": "03",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-04.jpg",
+        "id": "04",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-05.jpg",
+        "id": "05",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-06.jpg",
+        "id": "06",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-07.jpg",
+        "id": "07",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/05-site-rapido/carrossel-05_slide-08.jpg",
+        "id": "08",
+        "layout": "faixa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "05-site-rapido/imagens/p1-largada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p2-corrida-celular.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p3-corrida-notebook.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "05-site-rapido/imagens/p4-chegada-fita.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "06-base-digital": {
+    "gerado_em": "2026-12-01T12:34:10.301Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-01.jpg",
+        "id": "01",
+        "layout": "abertura",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s01-canteiro.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-02.jpg",
+        "id": "02",
+        "layout": "luz",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s02-predio-luz.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-03.jpg",
+        "id": "03",
+        "layout": "equipe",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s03-equipe-maquete.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-04.jpg",
+        "id": "04",
+        "layout": "laje",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s04-laje.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-05.jpg",
+        "id": "05",
+        "layout": "pedra",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s05-pedra.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-06.jpg",
+        "id": "06",
+        "layout": "empilhado",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s06-ilha-obra.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-07.jpg",
+        "id": "07",
+        "layout": "capacete",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s07-capacete.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-08.jpg",
+        "id": "08",
+        "layout": "cartao",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/06-base-digital/carrossel-06_slide-09.jpg",
+        "id": "09",
+        "layout": "escavadeira",
+        "avisos": [],
+        "menor_distancia_borda_px": 62,
+        "imagens": [
+          {
+            "arquivo": "06-base-digital/imagens/s09-escavadeira.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "07-marca-lembrada": {
+    "gerado_em": "2026-12-01T12:34:14.584Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-01.jpg",
+        "id": "01",
+        "layout": "borrifado-notebook",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "brand/folego-wordmark-borrifado-laranja.svg",
+            "ok": true,
+            "px": "300×52"
+          },
+          {
+            "arquivo": "07-marca-lembrada/imagens/s01-notebook-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-02.jpg",
+        "id": "02",
+        "layout": "palavra-cortada",
+        "avisos": [],
+        "menor_distancia_borda_px": 59,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-03.jpg",
+        "id": "03",
+        "layout": "borrifado-cabeca",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "brand/folego-wordmark-borrifado-laranja.svg",
+            "ok": true,
+            "px": "300×52"
+          },
+          {
+            "arquivo": "07-marca-lembrada/imagens/s03-cabeca-holografica-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-04.jpg",
+        "id": "04",
+        "layout": "cabeca-bloco",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "07-marca-lembrada/imagens/s04-cabeca-led.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-05.jpg",
+        "id": "05",
+        "layout": "lista-espacada",
+        "avisos": [],
+        "menor_distancia_borda_px": 91,
+        "imagens": [
+          {
+            "arquivo": "07-marca-lembrada/imagens/s05-figura-flutuando-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-06.jpg",
+        "id": "06",
+        "layout": "silhueta",
+        "avisos": [],
+        "menor_distancia_borda_px": 54,
+        "imagens": [
+          {
+            "arquivo": "07-marca-lembrada/imagens/s06-silhueta.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-07.jpg",
+        "id": "07",
+        "layout": "pergunta",
+        "avisos": [],
+        "menor_distancia_borda_px": 68,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-08.jpg",
+        "id": "08",
+        "layout": "silencio",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "07-marca-lembrada/imagens/s08-cabeca-silencio.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/07-marca-lembrada/carrossel-07_slide-09.jpg",
+        "id": "09",
+        "layout": "final",
+        "avisos": [],
+        "menor_distancia_borda_px": 54,
+        "imagens": [],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "08-planilha-sistema": {
+    "gerado_em": "2026-12-01T12:34:19.452Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-01.jpg",
+        "id": "01",
+        "layout": "capa",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s01-predio.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "brand/folego-wordmark-branco.svg",
+            "ok": true,
+            "px": "300×52"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-02.jpg",
+        "id": "02",
+        "layout": "objeto-escuro",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s02-papeis-cidade.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-03.jpg",
+        "id": "03",
+        "layout": "retrato",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s03-empresaria-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-04.jpg",
+        "id": "04",
+        "layout": "bracos",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s04-bracos-abertos.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-05.jpg",
+        "id": "05",
+        "layout": "contorno",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s05-fachada.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-06.jpg",
+        "id": "06",
+        "layout": "cartao",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s06-torre.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-07.jpg",
+        "id": "07",
+        "layout": "diagonal",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s07-galpao.jpg",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-08.jpg",
+        "id": "08",
+        "layout": "engrenagem",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s08-engrenagem.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/08-planilha-sistema/carrossel-08_slide-09.jpg",
+        "id": "09",
+        "layout": "final",
+        "avisos": [],
+        "menor_distancia_borda_px": 60,
+        "imagens": [
+          {
+            "arquivo": "08-planilha-sistema/imagens/s09-empresario.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "09-dois-segundos": {
+    "gerado_em": "2026-12-01T12:34:24.192Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-01.jpg",
+        "id": "01",
+        "layout": "capa",
+        "avisos": [],
+        "menor_distancia_borda_px": 90,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s01-turbante.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-02.jpg",
+        "id": "02",
+        "layout": "claro-figura",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s02-caveira.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-03.jpg",
+        "id": "03",
+        "layout": "escuro-figura",
+        "avisos": [],
+        "menor_distancia_borda_px": 112,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s03-coroa-vidro.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-04.jpg",
+        "id": "04",
+        "layout": "palavra-cortada",
+        "avisos": [],
+        "menor_distancia_borda_px": 46,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s01-turbante.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-05.jpg",
+        "id": "05",
+        "layout": "estatua",
+        "avisos": [],
+        "menor_distancia_borda_px": 67,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s05-estatua-borboleta.jpg",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-06.jpg",
+        "id": "06",
+        "layout": "coroa",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s06-mascara-coroa-recorte.png",
+            "ok": true,
+            "px": "759×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-07.jpg",
+        "id": "07",
+        "layout": "painel",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s07-painel-colagem.jpg",
+            "ok": true,
+            "px": "1536×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-08.jpg",
+        "id": "08",
+        "layout": "painel",
+        "avisos": [],
+        "menor_distancia_borda_px": null,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s07-painel-colagem.jpg",
+            "ok": true,
+            "px": "1536×1024"
+          },
+          {
+            "arquivo": "09-dois-segundos/imagens/adesivos-recorte.png",
+            "ok": true,
+            "px": "1536×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/09-dois-segundos/carrossel-09_slide-09.jpg",
+        "id": "09",
+        "layout": "final",
+        "avisos": [],
+        "menor_distancia_borda_px": 76,
+        "imagens": [
+          {
+            "arquivo": "09-dois-segundos/imagens/s09-armadura.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  },
+  "10-google-cidade": {
+    "gerado_em": "2026-12-01T12:34:28.521Z",
+    "tamanho_px": "2160×2700",
+    "slides": [
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-01.jpg",
+        "id": "01",
+        "layout": "abertura",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s01-gaviao.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-02.jpg",
+        "id": "02",
+        "layout": "corrida",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s02-guepardo.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-03.jpg",
+        "id": "03",
+        "layout": "rei",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s03-xadrez-explosao.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-04.jpg",
+        "id": "04",
+        "layout": "multidao",
+        "avisos": [],
+        "menor_distancia_borda_px": 58,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s04-chapeu-multidao.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-05.jpg",
+        "id": "05",
+        "layout": "barco",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s05-barco.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-06.jpg",
+        "id": "06",
+        "layout": "check",
+        "avisos": [],
+        "menor_distancia_borda_px": 59,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s06-check.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-07.jpg",
+        "id": "07",
+        "layout": "aguia",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s07-aguia.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-08.jpg",
+        "id": "08",
+        "layout": "camaleao",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s08-camaleao.jpg",
+            "ok": true,
+            "px": "759×1024"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      },
+      {
+        "arquivo": "entrega/10-google-cidade/carrossel-10_slide-09.jpg",
+        "id": "09",
+        "layout": "preguica",
+        "avisos": [],
+        "menor_distancia_borda_px": 61,
+        "imagens": [
+          {
+            "arquivo": "10-google-cidade/imagens/s09-preguica.jpg",
+            "ok": true,
+            "px": "1024×1280"
+          }
+        ],
+        "fontes": true,
+        "gerais": []
+      }
+    ]
+  }
+}

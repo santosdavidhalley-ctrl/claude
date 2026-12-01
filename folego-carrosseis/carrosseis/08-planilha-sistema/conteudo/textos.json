@@ -1,0 +1,62 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · **negrito laranja**",
+  "titulo_prancha": "PLANILHA × SISTEMA",
+  "assinatura": "FÔLEGO · SISTEMAS",
+  "slides": [
+    {"id": "01", "layout": "capa", "titulo": "SUA EMPRESA\nJÁ PASSOU\nDA FASE DA\n*PLANILHA?*"},
+    {
+      "id": "02",
+      "layout": "objeto-escuro",
+      "titulo": "6 SINAIS\nDE QUE VOCÊ\n*CRESCEU.*",
+      "texto": "Marcou 3 ou mais? A planilha\njá está segurando a sua empresa."
+    },
+    {
+      "id": "03",
+      "layout": "retrato",
+      "letras": "FÔLEGO",
+      "titulo": "DIGITA\n*DUAS VEZES*",
+      "texto": "Sinal 01: o pedido chega no WhatsApp,\nvai para a planilha e depois para a nota."
+    },
+    {
+      "id": "04",
+      "layout": "bracos",
+      "palavra": "PLANILHA",
+      "titulo": "Só uma pessoa sabe\nmexer na planilha.",
+      "texto": "Sinal 02: se ela sai de férias,\na empresa para junto."
+    },
+    {
+      "id": "05",
+      "layout": "contorno",
+      "titulo": "VERSÃO\n*FINAL (2)*",
+      "texto": "Sinal 03: ninguém sabe qual\narquivo é o certo."
+    },
+    {
+      "id": "06",
+      "layout": "cartao",
+      "titulo": "ERRO QUE\nCUSTA\nCARO",
+      "texto": "Sinal 04: uma fórmula\napagada e o relatório\ndo mês sai errado.",
+      "rotulo": "sinal 04"
+    },
+    {
+      "id": "07",
+      "layout": "diagonal",
+      "titulo": "Relatório\nleva *uma*\n*semana.*",
+      "texto": "Sinal 05: para saber quanto vendeu,\nalguém passa dias juntando números.",
+      "nota": "Num sistema, o número\nestá pronto **na hora**."
+    },
+    {
+      "id": "08",
+      "layout": "engrenagem",
+      "rotulo": "sinal 06",
+      "titulo": "VOCÊ NÃO\nSABE O\n*STATUS.*",
+      "texto": "O cliente pergunta do pedido e você\nabre 4 abas para conseguir responder."
+    },
+    {
+      "id": "09",
+      "layout": "final",
+      "titulo": "Quantos sinais\nvocê *marcou?*",
+      "texto": "3 ou mais? É hora de um sistema feito\npara o jeito da sua empresa trabalhar.\nA primeira conversa é gratuita.",
+      "pilula": "Fale com a gente · link na bio"
+    }
+  ]
+}

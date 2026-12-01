@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fôlego · Prancha</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  html, body { background: var(--preto); }
+  .prancha { width: 736px; position: relative; background: var(--preto); color: var(--gelo); padding: 80px 0 70px; }
+  .prancha h1 { position: absolute; top: 32px; font-family: var(--f-titulo); font-weight: 400; font-size: 17px; }
+  .prancha .e { left: 40px; } .prancha .d { right: 40px; text-align: right; color: var(--laranja); }
+  .prancha .g { margin: 0 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .prancha .g img { width: 100%; aspect-ratio: 4 / 5; display: block; }
+  .prancha .g span { position: absolute; }
+  .prancha p { position: absolute; bottom: 26px; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 14px; letter-spacing: .16em; }
+</style>
+</head>
+<body>
+<div class="prancha"><h1 class="e" id="t"></h1><h1 class="d" id="n"></h1><div class="g" id="g"></div><p>@FOLEGO.DIGITAL</p></div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), c = q.get('c'), n = +q.get('n');
+  const tx = await fetch(`../carrosseis/${c}/conteudo/textos.json`).then((r) => r.json());
+  document.getElementById('t').textContent = tx.titulo_prancha || 'VISUAL';
+  document.getElementById('n').textContent = c.slice(0, 2) + ' · ' + tx.slides.length + ' SLIDES';
+  document.getElementById('g').innerHTML = tx.slides.map((s) => `<img src="../entrega/${c}/carrossel-${c.slice(0, 2)}_slide-${s.id}.jpg" alt="">`).join('');
+  await Promise.all([...document.images].map((i) => i.decode())); await document.fonts.ready;
+  document.body.dataset.pronto = '1';
+})();
+</script>
+</body>
+</html>

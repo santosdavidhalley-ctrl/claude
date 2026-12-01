@@ -1,0 +1,12 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. Sem x/y a imagem cobre o slide inteiro. x, y, largura em px no slide (1080 × 1350).",
+  "01": {"foto": {"arquivo": "imagens/s01-gaviao.jpg", "x": -40, "y": -60, "largura": 1160}},
+  "02": {"foto": {"arquivo": "imagens/s02-guepardo.jpg"}},
+  "03": {"foto": {"arquivo": "imagens/s03-xadrez-explosao.jpg"}},
+  "04": {"foto": {"arquivo": "imagens/s04-chapeu-multidao.jpg"}},
+  "05": {"foto": {"arquivo": "imagens/s05-barco.jpg", "x": 0, "y": 200, "largura": 1080}},
+  "06": {"foto": {"arquivo": "imagens/s06-check.jpg", "x": 190, "y": 330, "largura": 700, "mistura": "lighten"}},
+  "07": {"foto": {"arquivo": "imagens/s07-aguia.jpg"}},
+  "08": {"foto": {"arquivo": "imagens/s08-camaleao.jpg"}},
+  "09": {"foto": {"arquivo": "imagens/s09-preguica.jpg"}}
+}

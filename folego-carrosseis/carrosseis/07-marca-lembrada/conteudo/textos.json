@@ -1,0 +1,56 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · **negrito laranja**",
+  "titulo_prancha": "MARCA LEMBRADA",
+  "assinatura": "MAIS QUE SORTE · FÔLEGO",
+  "site": "link na bio",
+  "vertical": "MARCA QUE FICA",
+  "slides": [
+    {
+      "id": "01", "layout": "borrifado-notebook",
+      "pilula_topo": "link na bio",
+      "chamada": "ARRASTE PARA O LADO",
+      "tela": "seu concorrente\né pior. e vende mais.",
+      "frase": "Calma: não é sorte.\nÉ **posicionamento**."
+    },
+    {
+      "id": "02", "layout": "palavra-cortada",
+      "palavra": "LEMBRA",
+      "titulo": "SEU CONCORRENTE\nÉ PIOR.\n*E VENDE MAIS.*",
+      "texto": "Produto pior, preço maior, e mesmo\nassim a fila está do lado de lá.\nA diferença não está no que ele\nvende. Está no que ele faz o\ncliente lembrar."
+    },
+    {
+      "id": "03", "layout": "borrifado-cabeca",
+      "frase": "não é o melhor que vende.\né o mais lembrado."
+    },
+    {
+      "id": "04", "layout": "cabeca-bloco",
+      "titulo": "QUEM É\nLEMBRADO\nÉ ESCOLHIDO",
+      "rodape": "MAIS QUE\nSORTE"
+    },
+    {
+      "id": "05", "layout": "lista-espacada",
+      "itens": ["UMA PROMESSA", "UM VISUAL", "UM TOM DE VOZ", "UMA FRASE", "TODO DIA", "EM TODO LUGAR"],
+      "texto": "Marca lembrada não é a que posta mais. É a que repete as mesmas coisas, do mesmo jeito, em todo lugar: no Instagram, no site, no WhatsApp e na fachada."
+    },
+    {
+      "id": "06", "layout": "silhueta",
+      "titulo": "CONSTÂNCIA\nNÃO É SORTE.\nÉ MÉTODO.",
+      "rodape": "MAIS QUE\nSORTE"
+    },
+    {
+      "id": "07", "layout": "pergunta",
+      "titulo": "QUEM\nSOMOS?",
+      "texto": "A Fôlego cuida para a sua marca dizer a mesma coisa em todo lugar: site, redes, anúncio e atendimento. Todo mês, sem cansar. Porque cliente compra de quem ele lembra."
+    },
+    {
+      "id": "08", "layout": "silencio",
+      "frase": "Faça sua marca\nser lembrada."
+    },
+    {
+      "id": "09", "layout": "final",
+      "titulo": "NÃO DEIXE\nSUA MARCA\nNA *SORTE.*",
+      "texto": "Enquanto o concorrente posta por postar,\nvocê pode ter um plano. Converse com a\ngente pelo link da bio.",
+      "pilula": "link na bio"
+    }
+  ]
+}

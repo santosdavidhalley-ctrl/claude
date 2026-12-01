@@ -1,0 +1,9 @@
+{
+  "_como_editar": "Este carrossel é uma faixa contínua de 8640 × 1350 (8 slides de 1080). As poses do corredor usam x e y da faixa inteira: o slide N vai de (N-1)×1080 a N×1080.",
+  "faixa": [
+    {"arquivo": "imagens/p1-largada.jpg", "x": 444, "y": 380, "largura": 700, "mistura": "multiply"},
+    {"arquivo": "imagens/p2-corrida-celular.jpg", "x": 1643, "y": 20, "largura": 1000, "mistura": "multiply"},
+    {"arquivo": "imagens/p3-corrida-notebook.jpg", "x": 3841, "y": 10, "largura": 1000, "mistura": "multiply"},
+    {"arquivo": "imagens/p4-chegada-fita.jpg", "x": 5880, "y": -150, "largura": 1100, "mistura": "multiply"}
+  ]
+}

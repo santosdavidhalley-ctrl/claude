@@ -1,0 +1,29 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. x, y, largura em px no slide (1080 × 1350); no painel 08–09 as medidas valem para a faixa inteira de 2160 × 1350.",
+  "01": {"foto": {"arquivo": "imagens/s01-mago.jpg", "x": 150, "y": 560, "largura": 820, "mistura": "lighten"}},
+  "03": {
+    "foto": {
+      "arquivo": "imagens/s03-monitor-crt.jpg",
+      "x": 0,
+      "y": -30,
+      "largura": 1080,
+      "tela": {"x": 125, "y": 318, "w": 405, "h": 330}
+    }
+  },
+  "05": {"foto": {"arquivo": "imagens/s05-ruinas.jpg", "x": 60, "y": 560, "largura": 960, "mistura": "lighten"}},
+  "06": {"foto": {"arquivo": "imagens/s06-controle.jpg", "x": 110, "y": 330, "largura": 920, "mistura": "lighten"}},
+  "07": {
+    "foto": {
+      "arquivo": "imagens/s07-bispo-peao.jpg",
+      "x": 0,
+      "y": 0,
+      "largura": 1080,
+      "mistura": "multiply",
+      "filtro": "brightness(1.04)"
+    }
+  },
+  "08": {
+    "cavalo": {"arquivo": "imagens/s08-cavalo.jpg", "x": 760, "y": 420, "largura": 640, "mistura": "lighten"},
+    "camera": {"arquivo": "imagens/s09-camera.jpg", "x": 1600, "y": 700, "largura": 720, "mistura": "lighten"}
+  }
+}

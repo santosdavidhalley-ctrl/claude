@@ -1,0 +1,108 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. x, y, largura em px no slide (1080 × 1350); no painel 07–08 as medidas valem para a faixa de 2160 × 1350. Os adesivos usam 'recorte' para pegar um objeto da folha adesivos-recorte.png.",
+  "01": {
+    "foto": {
+      "arquivo": "imagens/s01-turbante.jpg",
+      "x": -60,
+      "y": 230,
+      "largura": 1200,
+      "desvanecer": {"topo": 260, "raio": 38}
+    }
+  },
+  "02": {
+    "foto": {
+      "arquivo": "imagens/s02-caveira.jpg",
+      "x": 150,
+      "y": 400,
+      "largura": 860,
+      "mistura": "multiply",
+      "filtro": "brightness(1.04)"
+    },
+    "arame": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.66, "y0": 0.57, "x1": 0.98, "y1": 0.91},
+      "x": 60,
+      "y": 880,
+      "largura": 300,
+      "girar": -20
+    }
+  },
+  "03": {
+    "foto": {"arquivo": "imagens/s03-coroa-vidro.jpg", "x": 0, "y": 160, "largura": 1080, "desvanecer": {"topo": 160}}
+  },
+  "04": {
+    "foto": {
+      "arquivo": "imagens/s01-turbante.jpg",
+      "recorte": {"x0": 0, "y0": 0.1, "x1": 0.75, "y1": 1},
+      "x": -180,
+      "y": 320,
+      "largura": 760,
+      "filtro": "grayscale(1) sepia(1) saturate(6) hue-rotate(-18deg) brightness(.85) contrast(1.15)"
+    },
+    "morcego1": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.33, "y0": 0.58, "x1": 0.67, "y1": 0.87},
+      "x": 230,
+      "y": 250,
+      "largura": 240,
+      "girar": -12
+    },
+    "morcego2": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.33, "y0": 0.58, "x1": 0.67, "y1": 0.87},
+      "x": 640,
+      "y": 830,
+      "largura": 300,
+      "girar": 10
+    },
+    "rei": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.09, "y0": 0.02, "x1": 0.25, "y1": 0.48},
+      "x": 640,
+      "y": 1010,
+      "largura": 130
+    }
+  },
+  "05": {
+    "foto": {
+      "arquivo": "imagens/s05-estatua-borboleta.jpg",
+      "x": 60,
+      "y": 330,
+      "largura": 960,
+      "desvanecer": {"topo": 200}
+    },
+    "arame": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.66, "y0": 0.57, "x1": 0.98, "y1": 0.91},
+      "x": 560,
+      "y": 1000,
+      "largura": 420,
+      "girar": -14
+    }
+  },
+  "06": {
+    "foto": {"arquivo": "imagens/s06-mascara-coroa-recorte.png", "x": 380, "y": 270, "largura": 860},
+    "coroa": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.71, "y0": 0.1, "x1": 0.95, "y1": 0.45},
+      "x": 120,
+      "y": 1040,
+      "largura": 230,
+      "girar": -10
+    }
+  },
+  "07": {
+    "colagem": {"arquivo": "imagens/s07-painel-colagem.jpg", "x": 0, "y": -45, "largura": 2160},
+    "dado": {
+      "arquivo": "imagens/adesivos-recorte.png",
+      "recorte": {"x0": 0.05, "y0": 0.58, "x1": 0.25, "y1": 0.9},
+      "x": 1880,
+      "y": 160,
+      "largura": 150,
+      "girar": 20
+    }
+  },
+  "09": {
+    "foto": {"arquivo": "imagens/s09-armadura.jpg", "x": 220, "y": 340, "largura": 1000, "desvanecer": {"topo": 160}}
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · **negrito laranja**. O carrossel é uma faixa contínua: cada slide é uma janela de 1080 px; lado = onde fica o texto (esq/dir).",
+  "titulo_prancha": "SITE RÁPIDO",
+  "rodape": "@folego.digital",
+  "slides": [
+    {"id": "01", "layout": "faixa", "tipo": "capa", "lado": "esq", "titulo": "POR QUE\nSEU SITE\nPRECISA SER\n*RÁPIDO*"},
+    {"id": "02", "layout": "faixa", "tipo": "lista", "lado": "esq", "titulo": "AQUI ESTÃO\n*5 MOTIVOS*"},
+    {
+      "id": "03", "layout": "faixa", "tipo": "motivo", "lado": "dir", "numero": "01",
+      "titulo": "O GOOGLE\n*PREFERE*",
+      "texto": "Velocidade e experiência da página\nentram na conta do Google para decidir\n**quem aparece primeiro**."
+    },
+    {
+      "id": "04", "layout": "faixa", "tipo": "motivo", "lado": "esq", "numero": "02",
+      "titulo": "MAIS\n*CONTATOS*",
+      "texto": "Mais da metade das visitas no celular\né abandonada se a página leva\n**mais de 3 segundos** para abrir (Google)."
+    },
+    {
+      "id": "05", "layout": "faixa", "tipo": "motivo", "lado": "dir", "numero": "03",
+      "titulo": "O CELULAR\n*AGRADECE*",
+      "texto": "Seu cliente chega pelo celular,\nmuitas vezes no 4G. Site leve\n**abre em qualquer lugar**."
+    },
+    {
+      "id": "06", "layout": "faixa", "tipo": "motivo", "lado": "esq", "numero": "04",
+      "titulo": "*CREDIBI-*\n*LIDADE*",
+      "texto": "Site lento parece abandonado.\nRápido passa a sensação de\n**empresa organizada**."
+    },
+    {
+      "id": "07", "layout": "faixa", "tipo": "motivo", "lado": "dir", "numero": "05",
+      "titulo": "ANÚNCIO\nMAIS *BARATO*",
+      "texto": "A experiência da página entra no\nÍndice de Qualidade do Google Ads:\n**página melhor tende a pagar menos**."
+    },
+    {
+      "id": "08", "layout": "faixa", "tipo": "final", "lado": "esq",
+      "titulo": "SEU SITE\nABRE\n*RÁPIDO?*",
+      "texto": "Faça o teste gratuito: a gente mede\na velocidade do seu site e mostra\n**o que dá para melhorar**.",
+      "pilula": "Teste grátis · link na bio",
+      "medidor": {"rotulo": "velocidade", "valor": "?", "nota": "descubra a sua"}
+    }
+  ]
+}

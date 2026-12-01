@@ -1,0 +1,75 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel (ou assets/...). x, y, largura em px no slide (1080 × 1350). recorte (0 a 1), base, mistura, filtro, desvanecer.",
+  "01": {
+    "foto": {
+      "arquivo": "imagens/s01-predio.jpg",
+      "x": -120,
+      "y": 120,
+      "largura": 1000,
+      "mistura": "multiply",
+      "filtro": "brightness(1.12) contrast(1.05)"
+    },
+    "marca": {"arquivo": "assets/brand/folego-wordmark-branco.svg", "x": 40, "y": 930, "largura": 1000}
+  },
+  "02": {
+    "foto": {
+      "arquivo": "imagens/s02-papeis-cidade.jpg",
+      "x": 90,
+      "y": -40,
+      "largura": 820,
+      "mistura": "lighten",
+      "desvanecer": {"base": 320}
+    }
+  },
+  "03": {"foto": {"arquivo": "imagens/s03-empresaria-recorte.png", "x": 300, "y": 430, "largura": 900}},
+  "04": {
+    "foto": {
+      "arquivo": "imagens/s04-bracos-abertos.jpg",
+      "x": 20,
+      "y": 360,
+      "largura": 700,
+      "mistura": "multiply",
+      "filtro": "brightness(1.08)"
+    }
+  },
+  "05": {
+    "foto": {
+      "arquivo": "imagens/s05-fachada.jpg",
+      "recorte": {"x0": 0, "y0": 0.14, "x1": 1, "y1": 0.78},
+      "x": 150,
+      "y": 500,
+      "largura": 780
+    }
+  },
+  "06": {"foto": {"arquivo": "imagens/s06-torre.jpg", "x": 340, "y": 120, "largura": 900, "mistura": "lighten"}},
+  "07": {
+    "foto": {
+      "arquivo": "imagens/s07-galpao.jpg",
+      "x": -80,
+      "y": 760,
+      "largura": 960,
+      "mistura": "multiply",
+      "filtro": "brightness(1.06)"
+    }
+  },
+  "08": {
+    "foto": {
+      "arquivo": "imagens/s08-engrenagem.jpg",
+      "x": 100,
+      "y": 260,
+      "largura": 880,
+      "mistura": "lighten",
+      "filtro": "brightness(.75)"
+    }
+  },
+  "09": {
+    "foto": {
+      "arquivo": "imagens/s09-empresario.jpg",
+      "x": 440,
+      "y": 300,
+      "largura": 900,
+      "mistura": "multiply",
+      "filtro": "brightness(1.08)"
+    }
+  }
+}

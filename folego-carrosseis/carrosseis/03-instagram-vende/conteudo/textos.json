@@ -1,0 +1,83 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · ~cinza~ · [tarja] · ((rabiscado)) · **negrito**. Os slides 08 e 09 formam um painel contínuo: os textos dos dois ficam no slide 08.",
+  "titulo_prancha": "INSTAGRAM QUE VENDE",
+  "etiqueta": "Instagram que vende",
+  "botoes": {"arraste": "Arraste para o lado", "salve": "Salve este post"},
+  "rodape": {
+    "contato": "Fale com a gente",
+    "arroba": "@folego.digital",
+    "aviso": "Conteúdo educativo da Fôlego.\nCompartilhe com quem posta\ntodo dia e não vende."
+  },
+  "slides": [
+    {
+      "id": "01",
+      "layout": "estrelas",
+      "titulo": "POSTAR TODO DIA\nOU POSTAR *CERTO?*",
+      "texto": "A resposta muda o resultado\ndo seu perfil.",
+      "pilula": "Comente sua resposta"
+    },
+    {
+      "id": "02",
+      "layout": "erros",
+      "linhas": ["*3 ERROS*", "QUE TE IMPEDEM", "DE ((VENDER))", "*NO INSTAGRAM*"],
+      "texto": "Simples, mas **muita** empresa ainda comete."
+    },
+    {
+      "id": "03",
+      "layout": "monitor",
+      "selo": "erro 01",
+      "titulo": "BIO QUE\n*NÃO VENDE*",
+      "texto": "Em 3 segundos a pessoa precisa\nentender o que você faz,\npara quem e como comprar."
+    },
+    {
+      "id": "04",
+      "layout": "sobreposto",
+      "linha1": "POST",
+      "sobre": "bonito",
+      "linha2": "SEM AÇÃO",
+      "nota": "(erro 02)",
+      "destaque": "Todo post precisa dizer o próximo\npasso: chamar, salvar ou clicar.",
+      "lembrete": "Salva isso e lembra:\npost sem chamada é **só enfeite**."
+    },
+    {
+      "id": "05",
+      "layout": "cena-escura",
+      "variante": "ruinas",
+      "titulo": "CONTEÚDO É *ARTE*,\nMAS TAMBÉM É *VENDA*",
+      "texto": "Erro 03: falar só de você. Mostre o\n**problema que você resolve** e o resultado."
+    },
+    {
+      "id": "06",
+      "layout": "cena-escura",
+      "variante": "controle",
+      "titulo": "POSTE, RESPONDA\nE *VENDA*",
+      "texto": "Bônus: direct parado esfria o cliente.\nResposta rápida fecha mais que post bonito."
+    },
+    {
+      "id": "07",
+      "layout": "peca",
+      "titulo": "COMO FECHAR\nMAIS CLIENTES PELO",
+      "destaque": "*INSTAGRAM*",
+      "texto": "Você não precisa correr atrás.\nO cliente pode vir até você."
+    },
+    {
+      "id": "08",
+      "layout": "panorama",
+      "lado": "esquerda",
+      "esquerda": {
+        "titulo": "MOSTRE O QUE\nVOCÊ *RESOLVE*",
+        "itens": [
+          "Mostre resultados reais.",
+          "Fale de benefícios, não só de serviços.",
+          "Deixe claro o próximo passo."
+        ]
+      },
+      "direita": {
+        "titulo": "USE *PROVAS*\n*SOCIAIS* A\nSEU FAVOR",
+        "texto": "Depoimentos, prints de conversa,\nantes e depois: isso cria confiança.",
+        "pilula": "Análise grátis do perfil · link na bio"
+      }
+    },
+    {"id": "09", "layout": "panorama", "lado": "direita", "usa": "08"}
+  ]
+}

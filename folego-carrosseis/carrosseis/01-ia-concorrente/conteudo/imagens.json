@@ -1,0 +1,43 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. x, y, largura em px no slide de 1080 × 1350 (a altura segue a proporção). recorte (0 a 1), base (alinha por baixo), mistura, filtro, desvanecer {topo, base, esquerda, direita}.",
+  "01": {"fundo": {"arquivo": "imagens/s01-robo-multidao.jpg"}},
+  "02": {
+    "foto": {
+      "arquivo": "imagens/s02-notebook-rocha.jpg",
+      "x": 0,
+      "y": 150,
+      "largura": 1080,
+      "desvanecer": {"topo": 140},
+      "tela": {"x": 268, "y": 483, "w": 488, "h": 294}
+    }
+  },
+  "03": {
+    "foto": {"arquivo": "imagens/s03-robo-tv.jpg", "x": 0, "y": 190, "largura": 1080, "desvanecer": {"topo": 200}}
+  },
+  "04": {
+    "foto": {"arquivo": "imagens/s04-foguete.jpg", "x": 0, "y": 170, "largura": 1080, "desvanecer": {"topo": 200}}
+  },
+  "05": {
+    "foto": {
+      "arquivo": "imagens/s05-capuz-monitores.jpg",
+      "x": 0,
+      "y": 30,
+      "largura": 1080,
+      "desvanecer": {"topo": 160}
+    }
+  },
+  "06": {"foto": {"arquivo": "imagens/s06-vulcao-luz.jpg", "x": 0, "base": 0, "largura": 1080}},
+  "07": {"foto": {"arquivo": "imagens/s07-oculos-vr.jpg", "x": 0, "y": -40, "largura": 1080}},
+  "08": {
+    "foto": {
+      "arquivo": "imagens/s08-montanha-bandeira.jpg",
+      "x": 0,
+      "y": 40,
+      "largura": 1080,
+      "desvanecer": {"topo": 200}
+    }
+  },
+  "09": {
+    "fundo": {"arquivo": "imagens/s01-robo-multidao.jpg", "filtro": "blur(14px) brightness(.55) saturate(1.2)"}
+  }
+}

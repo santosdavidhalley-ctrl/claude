@@ -1,0 +1,67 @@
+/* Carrossel 06 · composição (ref. R4). Medidas no slide de 1080 × 1350. */
+
+.c06 .camada { z-index: 1; }
+.c06 .assinatura { position: absolute; left: 0; right: 0; top: 62px; text-align: center; font-weight: 700; font-size: 16px; letter-spacing: .52em; text-transform: uppercase; z-index: 8; }
+.c06.escuro .assinatura { color: var(--areia); opacity: .8; }
+.c06.claro .assinatura { color: var(--cinza); }
+.c06 .logo-base { position: absolute; left: 0; right: 0; bottom: 60px; display: flex; justify-content: center; z-index: 8; }
+.c06 .logo-base .logo { height: 30px; }
+.c06 .titulo { left: 0; right: 0; text-align: center; }
+.c06 .texto.sub { left: 0; right: 0; text-align: center; font-size: 25px; }
+.c06 .arco { position: absolute; border-radius: 50%; z-index: 0; }
+
+/* 01 */
+.s-abertura .sombra { position: absolute; inset: 0; z-index: 2; background: linear-gradient(rgba(0,0,0,.3), transparent 30%, rgba(0,0,0,.55) 58%, rgba(0,0,0,.85)); }
+.s-abertura .tc { top: 770px; font-size: 60px; color: var(--gelo); }
+.s-abertura .td { top: 900px; font-size: 140px; }
+.s-abertura .sub { top: 1080px; }
+
+/* 02 */
+.s-luz .rotulo-esp { position: absolute; left: 0; right: 0; top: 400px; text-align: center; font-weight: 900; font-size: 20px; letter-spacing: .6em; text-transform: uppercase; color: var(--laranja); z-index: 4; }
+.s-luz .tc { top: 450px; font-size: 88px; color: var(--preto); }
+.s-luz .sub { top: 660px; }
+
+/* 03 */
+.s-equipe .tc { top: 880px; font-size: 84px; color: var(--gelo); }
+.s-equipe .sub { top: 1080px; }
+
+/* 04 */
+.s-laje .a-preto { left: 730px; top: 700px; width: 900px; height: 900px; border: 46px solid var(--preto); }
+.s-laje .a-laranja { left: 790px; top: 760px; width: 780px; height: 780px; border: 30px solid var(--laranja); }
+.s-laje .tc { left: auto; right: 76px; top: 300px; text-align: right; font-size: 72px; color: var(--preto); }
+.s-laje .tc .ln:last-child { margin-right: -10px; }
+.c06.s-laje .texto.sub { left: auto; right: 76px; top: 476px; text-align: right; }
+
+/* 05 */
+.s-pedra .a-sutil { left: -380px; top: 760px; width: 900px; height: 900px; border: 26px solid rgba(255,89,17,.65); }
+.s-pedra .tc { top: 860px; font-size: 64px; color: var(--gelo); }
+.c06.s-pedra .texto.sub { left: auto; right: 90px; top: 300px; width: 380px; text-align: left; font-size: 22px; color: var(--laranja); font-weight: 700; }
+
+/* 06 */
+.s-empilhado .pilha-palavra { position: absolute; left: 0; right: 0; top: 300px; display: flex; flex-direction: column; align-items: center; z-index: 0; }
+.s-empilhado .pilha-palavra span { font-family: var(--f-titulo); font-size: 240px; line-height: .8; color: var(--laranja); }
+.s-empilhado .tc { left: 76px; right: auto; top: 160px; text-align: left; font-size: 52px; color: var(--preto); }
+.c06.s-empilhado .texto.sub { left: auto; right: 76px; top: 1096px; text-align: right; font-size: 22px; }
+
+/* 07 */
+.s-capacete .bloco-lj { position: absolute; background: var(--laranja); z-index: 0; }
+.s-capacete .b1 { left: 0; top: 520px; width: 130px; height: 130px; }
+.s-capacete .b2 { left: 130px; top: 650px; width: 60px; height: 60px; opacity: .7; }
+.c06.s-capacete .texto.sub { left: 76px; right: auto; top: 720px; text-align: left; font-size: 24px; width: 420px; }
+.s-capacete .tg { left: 60px; right: auto; top: 860px; text-align: left; font-size: 200px; line-height: .92; color: var(--gelo); }
+
+/* 08 */
+.s-cartao .perspectiva { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 0; }
+.s-cartao .cartao-girado { position: absolute; left: 240px; top: 330px; width: 600px; height: 600px; background: var(--gelo); border: 5px solid var(--preto); transform: rotate(45deg); z-index: 3; box-shadow: 0 0 0 26px var(--gelo); }
+.s-cartao .cartao-dentro { position: absolute; inset: 0; transform: rotate(-45deg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; }
+.s-cartao .tc { position: static; font-size: 56px; color: var(--preto); }
+.s-cartao ol { list-style: none; counter-reset: b; display: flex; flex-direction: column; gap: 6px; }
+.s-cartao li { counter-increment: b; font-weight: 700; font-size: 22px; color: var(--preto); }
+.s-cartao li::before { content: counter(b, decimal-leading-zero) '  '; color: var(--laranja); font-weight: 900; }
+.s-cartao .cartao-dentro p { font-size: 17px; color: var(--cinza); }
+
+/* 09 */
+.s-escavadeira .a-final { left: 700px; top: 820px; width: 760px; height: 760px; border: 34px solid var(--laranja); }
+.s-escavadeira .tc { left: auto; right: 76px; top: 240px; text-align: right; font-size: 92px; color: var(--gelo); }
+.c06.s-escavadeira .texto.sub { left: auto; right: 76px; top: 560px; text-align: right; }
+.s-escavadeira .pilula.cta { right: 76px; top: 700px; }

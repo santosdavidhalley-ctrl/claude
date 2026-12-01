@@ -1,0 +1,115 @@
+/* Carrossel 03 · composição (ref. R3). Medidas no slide de 1080 × 1350. */
+
+.c03 .titulo { left: 0; right: 0; text-align: center; }
+.c03 .texto.sub { left: 0; right: 0; text-align: center; font-size: 26px; }
+.c03 .camada { z-index: 1; }
+
+/* etiqueta-pílula "Instagram que vende" */
+.c03 .etiqueta { position: absolute; top: 66px; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; font-size: 18px; z-index: 7; }
+.c03 .etiqueta i { width: 10px; height: 10px; border-radius: 50%; background: var(--laranja); }
+.c03.escuro .etiqueta { background: #1a1a1a; color: var(--areia); border: 1px solid #333; }
+.c03.claro .etiqueta { background: #fff; color: var(--preto); border: 1px solid #d8d8d0; }
+.c03 .etiqueta.centro { left: 50%; transform: translateX(-50%); }
+.c03 .etiqueta.direita { right: 120px; top: 120px; }
+.c03 .etiqueta.inline { position: static; }
+
+/* dois botões */
+.c03 .botoes { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 16px; z-index: 7; }
+.c03 .botoes .pilula { position: static; height: 56px; font-size: 19px; }
+.c03 .botoes .pilula svg { width: 22px; height: 22px; }
+
+/* faixa de rodapé */
+.c03 .faixa-rodape { position: absolute; left: 0; right: 0; bottom: 0; height: 128px; display: flex; align-items: center; gap: 34px; padding: 0 76px; z-index: 8; }
+.c03 .faixa-rodape.escuro { background: #141414; border-top: 1px solid #262626; }
+.c03 .faixa-rodape.claro { background: transparent; border-top: 1px solid var(--linha-clara); }
+.c03 .faixa-rodape .logo { height: 24px; }
+.c03 .faixa-rodape .contato { display: flex; flex-direction: column; gap: 4px; font-size: 16px; }
+.c03 .faixa-rodape .contato small { font-size: 13px; opacity: .7; }
+.c03 .faixa-rodape .contato span { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.c03 .faixa-rodape .contato svg { width: 20px; height: 20px; color: var(--laranja); }
+.c03 .faixa-rodape p { margin-left: auto; font-size: 13px; line-height: 1.35; opacity: .55; text-align: right; }
+.c03 .faixa-rodape.escuro { color: var(--areia); }
+.c03 .faixa-rodape.claro { color: var(--preto); }
+
+/* rabiscos */
+.c03 .rabisco { position: absolute; width: 120px; z-index: 3; }
+.c03 .doodle { position: absolute; z-index: 3; }
+.c03 .circulado { border: 0; padding: 0 .16em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'%3E%3Cpath d='M30 58 C 20 18, 160 4, 262 20 C 300 28, 296 70, 240 84 C 160 100, 40 96, 14 70 C 2 56, 40 36, 90 30' fill='none' stroke='%23FF5911' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E") center / 112% 135% no-repeat; }
+.c03 .faixa { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 0; }
+
+/* 01 · estrelas */
+.s-estrelas .estrelas img { position: absolute; opacity: .5; }
+.s-estrelas .tc { top: 150px; font-size: 62px; }
+.s-estrelas .sub { top: 310px; }
+.s-estrelas .pilula.cta { left: 50%; transform: translateX(-50%); top: 412px; }
+
+/* 02 · erros */
+.s-erros .textura { position: absolute; inset: 0; background: radial-gradient(#d9d9d2 1px, transparent 1.2px) 0 0 / 7px 7px; opacity: .55; }
+.s-erros .z-topo { left: 150px; top: 90px; transform: rotate(20deg); }
+.s-erros .l1 { top: 320px; font-size: 150px; }
+.s-erros .l2 { top: 492px; font-size: 56px; }
+.s-erros .l3 { top: 566px; font-size: 64px; }
+.s-erros .l4 { top: 668px; font-size: 86px; }
+.s-erros .sub { top: 812px; }
+.s-erros .botoes { top: 900px; }
+
+/* 03 · monitor */
+.s-monitor .tela { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 0 9%; gap: 6%; }
+.s-monitor .tela .selo { font-family: var(--f-titulo); font-size: 22px; color: var(--preto); background: var(--laranja); padding: 6px 14px; border-radius: 8px; text-transform: uppercase; }
+.s-monitor .tt { position: static; text-align: left; font-size: 54px; color: var(--gelo); }
+.s-monitor .st { position: static; font-size: 22px; color: var(--areia); text-align: left; }
+.s-monitor .z-mon { right: 70px; top: 300px; transform: rotate(-12deg); }
+.s-monitor .botoes.mon { top: 1060px; }
+
+/* 04 · sobreposto */
+.s-sobreposto .fx-topo { z-index: 1; }
+.s-sobreposto .arco-cinza { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 0; }
+.s-sobreposto .z-dir { right: 120px; top: 200px; transform: rotate(-20deg); }
+.s-sobreposto .titulo { left: 0; right: 0; text-align: center; color: var(--preto); font-size: 132px; }
+.s-sobreposto .l1 { top: 300px; }
+.s-sobreposto .l2 { top: 520px; font-size: 118px; }
+.s-sobreposto .cursiva { position: absolute; left: 0; right: 0; top: 362px; text-align: center; font-family: var(--f-texto); font-weight: 900; font-style: italic; font-size: 176px; letter-spacing: -.03em; color: var(--laranja); transform: rotate(-9deg); z-index: 5; text-shadow: 0 6px 0 var(--gelo); }
+.s-sobreposto .nota-pq { position: absolute; right: 150px; top: 668px; font-size: 22px; color: var(--cinza); z-index: 4; }
+.s-sobreposto .destaque-oval { position: absolute; left: 76px; top: 770px; padding: 22px 40px; border: 3px solid var(--laranja); border-radius: 50%; font-weight: 700; font-size: 25px; line-height: 1.3; color: var(--preto); z-index: 4; transform: rotate(-3deg); }
+.s-sobreposto .lembrete { position: absolute; left: 76px; top: 950px; display: flex; align-items: center; gap: 18px; z-index: 4; }
+.s-sobreposto .lembrete svg { width: 80px; }
+.s-sobreposto .lembrete .marcador { width: 54px; height: 54px; border-radius: 10px; background: var(--laranja); color: var(--preto); display: grid; place-items: center; }
+.s-sobreposto .lembrete .marcador svg { width: 28px; }
+.s-sobreposto .lembrete p { font-size: 22px; line-height: 1.35; color: var(--cinza); }
+.s-sobreposto .lembrete p b { color: var(--preto); }
+
+/* 05, 06 · cenas escuras */
+.s-cena .tc { top: 150px; font-size: 56px; }
+.s-cena .sub { top: 300px; }
+.s-cena .botoes.cena { top: 408px; }
+.s-cena .z-cena { right: 80px; top: 470px; transform: rotate(-14deg); }
+.v-controle .cartao-incl { position: absolute; left: 90px; top: 70px; width: 980px; height: 1240px; background: #0d0d0d; transform: rotate(-4deg); z-index: 0; box-shadow: 0 0 0 1px #1d1d1d; }
+.v-controle .fx-ctrl { z-index: 1; }
+
+/* 07 · peça */
+.s-peca .pontos { position: absolute; left: 0; right: 0; top: 400px; display: flex; justify-content: center; align-items: center; gap: 10px; z-index: 6; }
+.s-peca .pontos i { width: 26px; height: 26px; border-radius: 50%; background: var(--laranja); }
+.s-peca .pontos i:nth-child(2) { background: var(--preto); }
+.s-peca .pontos i:nth-child(3) { background: #bbb; margin-right: 8px; }
+.s-peca .tc { top: 478px; font-size: 52px; color: var(--preto); }
+.s-peca .td { top: 600px; font-size: 110px; }
+.s-peca .sub { top: 740px; }
+.s-peca .botoes.peca { top: 840px; }
+
+/* 08–09 · painel contínuo */
+.s-panorama .faixa-2160 { position: absolute; top: 0; left: 0; width: 2160px; height: 1350px; }
+.s-panorama.lado-direita .faixa-2160 { left: -1080px; }
+.s-panorama .fundo-grade { width: 2160px; }
+.s-panorama .faixa-larga { position: absolute; inset: 0; width: 2160px; height: 1350px; z-index: 0; }
+.s-panorama .camada { z-index: 2; }
+.s-panorama .doodle.a1 { left: 540px; top: 236px; width: 56px; }
+.s-panorama .doodle.a2 { left: 600px; top: 1020px; width: 40px; opacity: .8; }
+.s-panorama .te { left: 110px; right: auto; top: 220px; text-align: left; font-size: 66px; }
+.s-panorama .itens { position: absolute; left: 110px; top: 430px; width: 560px; list-style: none; display: flex; flex-direction: column; gap: 18px; z-index: 4; }
+.s-panorama .itens li { position: relative; padding-left: 34px; font-size: 27px; line-height: 1.3; color: var(--areia); }
+.s-panorama .itens li::before { content: ''; position: absolute; left: 0; top: 12px; width: 14px; height: 14px; border-radius: 50%; background: var(--laranja); }
+.s-panorama .p-esq { left: 110px; top: 760px; height: 58px; font-size: 19px; }
+.s-panorama .etiqueta.p-dir { left: 1480px; top: 150px; }
+.s-panorama .td2 { left: 1480px; right: auto; top: 230px; text-align: left; font-size: 64px; }
+.s-panorama .sd { left: 1480px; right: auto; top: 470px; text-align: left; font-size: 25px; }
+.s-panorama .pilula.cta-d { left: 1480px; top: 590px; height: 64px; font-size: 21px; }

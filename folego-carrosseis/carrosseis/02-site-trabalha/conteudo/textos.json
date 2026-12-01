@@ -1,0 +1,89 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · ~cinza~ · [tarja] · ((contornado)) · **negrito**",
+  "titulo_prancha": "SITE QUE TRABALHA",
+  "slides": [
+    {
+      "id": "01",
+      "layout": "padrao",
+      "tema": "escuro",
+      "variante": "xadrez",
+      "titulo": "SEU SITE\nTRABALHA\n*OU SÓ*\n*EXISTE?*",
+      "texto": "7 sinais de que ele está\nperdendo clientes.\nO 4º é o mais comum.",
+      "frase": "Arraste e\nfaça o teste."
+    },
+    {
+      "id": "02",
+      "layout": "padrao",
+      "tema": "claro",
+      "variante": "notebook",
+      "nota": "sinal\n01 de 07",
+      "titulo": "DEMORA\nPARA ABRIR.\n*O CLIENTE*\n*NÃO ESPERA.*",
+      "frase": "Mais da metade das visitas no celular\né abandonada acima de 3 segundos (Google).",
+      "tela": "carregando…"
+    },
+    {
+      "id": "03",
+      "layout": "padrao",
+      "tema": "escuro",
+      "variante": "megafone",
+      "nota": "sinal\n02 de 07",
+      "titulo": "NINGUÉM\nSABE O QUE\n*FAZER.*",
+      "texto": "Sem botão de WhatsApp à vista,\no visitante olha, não acha\ne vai embora."
+    },
+    {
+      "id": "04",
+      "layout": "gigante",
+      "tema": "claro",
+      "titulo_pequeno": "NO CELULAR,",
+      "titulo": "*QUEBRA.*",
+      "texto": "Letra miúda, botão que não\nclica, foto cortada. E é no\ncelular que seu cliente está.",
+      "frase": "sinal 03 de 07"
+    },
+    {
+      "id": "05",
+      "layout": "padrao",
+      "tema": "escuro",
+      "variante": "painel",
+      "nota": "sinal 04 de 07\n*o mais comum*",
+      "titulo": "VOCÊ NÃO\nSABE QUEM\n*VISITA.*",
+      "texto": "Sem medição, você não sabe\nde onde vem o cliente\nnem onde ele desiste.",
+      "frase": "Dados primeiro.\nOpinião depois."
+    },
+    {
+      "id": "06",
+      "layout": "letra",
+      "tema": "claro",
+      "letra": "G",
+      "nota": "sinal 05 de 07",
+      "titulo": "NÃO\nAPARECE NO\n*GOOGLE.*",
+      "texto": "Procuram “seu serviço + sua cidade”\ne quem aparece leva o cliente."
+    },
+    {
+      "id": "07",
+      "layout": "padrao",
+      "tema": "escuro",
+      "variante": "cartao",
+      "titulo": "RODAPÉ\nDE 2019?\n*PARECE*\n*FECHADO.*",
+      "texto": "Blog parado, promoção vencida,\nfoto antiga. Quem vê, desconfia.\nsinal 06 de 07",
+      "cartao": "ATUALIZADO\nEM *2019*"
+    },
+    {
+      "id": "08",
+      "layout": "padrao",
+      "tema": "claro",
+      "variante": "astronauta",
+      "titulo": "SEM PROVA,\nSEM\n*CONFIANÇA.*",
+      "texto": "Sem depoimentos, endereço\nou CNPJ, o visitante fica\nna dúvida e não chama.",
+      "frase": "sinal 07 de 07"
+    },
+    {
+      "id": "09",
+      "layout": "final",
+      "tema": "escuro",
+      "nota": "Seu site.\nNosso fôlego.\nCliente chegando.",
+      "titulo": "QUANTOS\nSINAIS VOCÊ\n*MARCOU?*",
+      "texto": "Faça o diagnóstico gratuito\ndo seu site.",
+      "pilula": "LINK NA BIO"
+    }
+  ]
+}

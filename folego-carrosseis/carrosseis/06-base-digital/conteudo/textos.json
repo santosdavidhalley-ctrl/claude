@@ -1,0 +1,57 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · **negrito laranja**",
+  "titulo_prancha": "BASE DIGITAL",
+  "assinatura": "FÔLEGO · BASE DIGITAL",
+  "slides": [
+    {
+      "id": "01", "layout": "abertura",
+      "titulo": "CRESCER\nCOMEÇA PELA",
+      "destaque": "*BASE.*",
+      "texto": "Antes de investir em anúncio, confira as\n5 bases. A última é a que mais falta."
+    },
+    {
+      "id": "02", "layout": "luz",
+      "rotulo": "base 01",
+      "titulo": "DOMÍNIO\n*PRÓPRIO*",
+      "texto": "seunegocio.com.br passa confiança.\nPerfil de rede social não é endereço."
+    },
+    {
+      "id": "03", "layout": "equipe",
+      "titulo": "SITE QUE\n*AGUENTA*",
+      "texto": "Base 02: rápido, seguro e no seu nome.\nEle atende enquanto você dorme."
+    },
+    {
+      "id": "04", "layout": "laje",
+      "titulo": "WHATSAPP\n*ORGANIZADO*",
+      "texto": "Base 03: etiquetas, respostas prontas\ne nenhum cliente sem resposta."
+    },
+    {
+      "id": "05", "layout": "pedra",
+      "titulo": "PERFIL NO\n*GOOGLE*",
+      "texto": "Base 04: perfil da empresa\ncompleto, com fotos, horário\ne avaliações. É o primeiro\nlugar onde te procuram."
+    },
+    {
+      "id": "06", "layout": "empilhado",
+      "palavra": "BASE",
+      "titulo": "BASE 05:\n*MEDIÇÃO*",
+      "texto": "Sem números, você não sabe\no que funciona. É a base que\n**mais falta** nas empresas."
+    },
+    {
+      "id": "07", "layout": "capacete",
+      "titulo": "BASE\nFIRME",
+      "texto": "Com a base pronta, cada real\nem anúncio rende mais."
+    },
+    {
+      "id": "08", "layout": "cartao",
+      "titulo": "AS 5\n*BASES*",
+      "itens": ["Domínio próprio", "Site que aguenta", "WhatsApp organizado", "Perfil no Google", "Medição"],
+      "nota": "Salve e confira uma por uma."
+    },
+    {
+      "id": "09", "layout": "escavadeira",
+      "titulo": "A FORÇA\nVEM DA\n*BASE.*",
+      "texto": "Revisamos a base digital da sua\nempresa de graça e mostramos\no que falta para crescer.",
+      "pilula": "Revisão grátis · link na bio"
+    }
+  ]
+}

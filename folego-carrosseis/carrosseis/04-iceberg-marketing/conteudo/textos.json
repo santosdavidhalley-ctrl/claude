@@ -1,0 +1,99 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · [tarja] · **negrito**",
+  "titulo_prancha": "ICEBERG DO MARKETING",
+  "slides": [
+    {
+      "id": "01",
+      "layout": "iceberg",
+      "tema": "laranja",
+      "titulo": "ICEBERG",
+      "titulo_lado": "DO SEU MARKETING",
+      "acima": ["posts", "anúncios", "site", "promoções"],
+      "abaixo": ["posicionamento", "público certo", "oferta", "atendimento", "dados"],
+      "pilula": "Arraste e mergulhe ↓"
+    },
+    {
+      "id": "02",
+      "layout": "grade",
+      "tema": "escuro",
+      "titulo": "POST\nBONITO\nÉ SÓ A\n*PONTA.*",
+      "avisos": ["Novo seguidor", "12 curtidas", "Comentário novo"],
+      "pilula": "o que vende fica embaixo ↓"
+    },
+    {
+      "id": "03",
+      "layout": "objeto",
+      "tema": "laranja",
+      "variante": "boca",
+      "intro": "a sua [marca] tem um",
+      "titulo": "TOM\nDE\nVOZ?",
+      "texto": "Se cada post fala de um jeito,\nninguém lembra de você.",
+      "pilula": "embaixo da água · 01"
+    },
+    {
+      "id": "04",
+      "layout": "objeto",
+      "tema": "laranja",
+      "variante": "alvo",
+      "fundo_palavra": "ALVO",
+      "intro": "[erro comum]",
+      "titulo": "NA HORA DE ESCOLHER\nO PÚBLICO",
+      "selo": "falar com todo mundo é falar com ninguém",
+      "pilula": "embaixo da água · 02"
+    },
+    {
+      "id": "05",
+      "layout": "listras",
+      "tema": "escuro",
+      "intro": "desvendando o poder da",
+      "titulo": "OFERTA\n*CERTA*",
+      "texto": "O que você vende, para quem\ne por que comprar agora.",
+      "pilula": "embaixo da água · 03"
+    },
+    {
+      "id": "06",
+      "layout": "celular",
+      "tema": "escuro",
+      "intro": "entendendo o",
+      "titulo": "ATENDIMENTO\n*NO WHATSAPP*",
+      "tarja": "a venda acontece (ou morre) aqui",
+      "conversa": [
+        ["c", "Oi! Vocês atendem sábado?"],
+        ["c", "Quanto custa?"],
+        ["f", "Oi, Ana! Atendemos sim, das 8h às 13h. Te mando os valores agora 👇"]
+      ],
+      "pilula": "embaixo da água · 04"
+    },
+    {
+      "id": "07",
+      "layout": "estatua",
+      "tema": "escuro",
+      "tarja": "sem dados",
+      "titulo": "VOCÊ ANUNCIA\nDE OLHOS\n*VENDADOS*",
+      "texto": "embaixo da água · 05: medir o que funciona"
+    },
+    {
+      "id": "08",
+      "layout": "lista",
+      "tema": "escuro",
+      "titulo": "CONFIRA\nO SEU",
+      "destaque": "*ICEBERG:*",
+      "itens": [
+        "Posicionamento claro",
+        "Público definido",
+        "Oferta que se entende",
+        "Atendimento rápido",
+        "Números acompanhados"
+      ],
+      "pilula": "Salve para revisar"
+    },
+    {
+      "id": "09",
+      "layout": "pessoa",
+      "tema": "laranja",
+      "tarja": "quer ajuda para olhar embaixo da água?",
+      "titulo": "VAMOS\nMERGULHAR\nJUNTOS?",
+      "pilula": "Conversa grátis · link na bio"
+    }
+  ]
+}

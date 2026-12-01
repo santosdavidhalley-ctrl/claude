@@ -1,0 +1,17 @@
+{
+  "_como_editar": "arquivo: caminho a partir da pasta do carrossel. x, y, largura em px no slide (1080 × 1350). recorte (0 a 1), base, mistura, filtro, desvanecer.",
+  "01": {"foto": {"arquivo": "imagens/s01-iceberg.jpg"}},
+  "03": {"foto": {"arquivo": "imagens/s03-boca-megafone-recorte.png", "x": 400, "y": -40, "largura": 700}},
+  "04": {"foto": {"arquivo": "imagens/s04-alvo-dardos-recorte.png", "x": 120, "y": -40, "largura": 1080}},
+  "05": {"foto": {"arquivo": "imagens/s05-mao-aneis.jpg", "x": -60, "y": 40, "largura": 900, "mistura": "lighten"}},
+  "07": {
+    "foto": {
+      "arquivo": "imagens/s07-estatua-vendada.jpg",
+      "x": 0,
+      "y": 300,
+      "largura": 1080,
+      "desvanecer": {"topo": 220}
+    }
+  },
+  "09": {"foto": {"arquivo": "imagens/s09-pessoa-celular.jpg"}}
+}

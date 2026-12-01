@@ -1,0 +1,77 @@
+/* Carrossel 08 · composição (ref. R7). Medidas no slide de 1080 × 1350. O amarelo virou Laranja Fôlego. */
+
+.c08.claro { background: #F7F7F5; }
+.c08 .camada.fig { z-index: 1; }
+.c08 .camada.marca { z-index: 4; }
+.c08 .assinatura { position: absolute; left: 0; right: 0; top: 60px; text-align: center; font-weight: 700; font-size: 16px; letter-spacing: .52em; z-index: 8; }
+.c08.escuro .assinatura { color: var(--areia); opacity: .8; }
+.c08.claro .assinatura { color: var(--cinza); }
+.c08 .logo-base { position: absolute; left: 0; right: 0; bottom: 58px; display: flex; justify-content: center; z-index: 8; }
+.c08 .logo-base.esq { justify-content: flex-start; left: 120px; }
+.c08 .logo-base.dir { justify-content: flex-end; right: 120px; }
+.c08 .logo-base .logo { height: 32px; }
+.c08 .titulo.frase { font-family: var(--f-texto); font-weight: 900; text-transform: none; letter-spacing: -.015em; line-height: 1.08; }
+.c08 .quadrado { position: absolute; width: 34px; height: 34px; background: var(--laranja); z-index: 4; }
+
+/* 01 */
+.s-capa .arco-topo { position: absolute; left: -220px; top: -260px; width: 560px; height: 560px; border-radius: 50%; border: 60px solid var(--laranja); z-index: 0; }
+.s-capa .arco-base { position: absolute; left: 640px; top: 860px; width: 640px; height: 640px; border-radius: 50%; border: 70px solid var(--laranja); z-index: 3; }
+.s-capa .tt { right: 76px; top: 150px; text-align: right; font-size: 66px; color: var(--preto); }
+.s-capa .camada.marca { filter: drop-shadow(0 10px 30px rgba(0,0,0,.35)); }
+
+/* 02 */
+.s-objeto .bloco { position: absolute; left: 520px; top: 150px; width: 360px; height: 420px; background: var(--laranja); z-index: 0; }
+.s-objeto .tt { left: 0; right: 0; top: 860px; text-align: center; font-size: 82px; color: var(--gelo); }
+.c08.s-objeto .texto.sub { left: 0; right: 0; top: 1124px; text-align: center; }
+
+/* 03 */
+.s-retrato .letras { position: absolute; left: 320px; top: 640px; font-family: var(--f-titulo); font-size: 330px; line-height: .8; color: var(--laranja); z-index: 0; white-space: nowrap; }
+.s-retrato .seta-diag { position: absolute; left: 76px; top: 160px; width: 90px; height: 90px; color: var(--laranja); transform: rotate(45deg); z-index: 4; }
+.s-retrato .seta-diag svg { width: 100%; height: 100%; stroke-width: 5.5; }
+.s-retrato .tt { left: 190px; top: 160px; font-size: 64px; color: var(--preto); }
+.s-retrato .sub { left: 190px; top: 330px; font-size: 22px; }
+
+/* 04 */
+.s-bracos .palavra { position: absolute; left: -40px; top: 820px; font-family: var(--f-titulo); font-size: 270px; line-height: .8; color: var(--laranja); transform: scaleY(1.5); transform-origin: top; z-index: 0; white-space: nowrap; }
+.s-bracos .tt { left: 0; right: 0; top: 180px; text-align: center; font-size: 46px; color: var(--preto); }
+.s-bracos .sub { left: 0; right: 0; top: 300px; text-align: center; font-size: 22px; }
+.s-bracos .q4 { left: 690px; top: 380px; width: 26px; height: 26px; }
+.s-bracos .linha-v { position: absolute; left: 960px; top: 560px; width: 2px; height: 600px; background: var(--preto); z-index: 3; }
+
+/* 05 */
+.s-contorno .tt { left: 0; right: 0; top: 190px; text-align: center; font-size: 76px; color: var(--preto); }
+.s-contorno .sub { left: 0; right: 0; top: 380px; text-align: center; font-size: 22px; }
+.s-contorno .contorno-svg { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 2; }
+
+/* 06 */
+.s-cartao .cartao { position: absolute; left: 76px; top: 300px; width: 420px; height: 820px; border-radius: 40px; background: var(--laranja); padding: 34px; z-index: 4; display: flex; flex-direction: column; gap: 26px; box-shadow: 0 0 60px rgba(255,89,17,.45); }
+.s-cartao .caixa { background: var(--gelo); border-radius: 26px; padding: 40px 30px; box-shadow: 0 16px 30px rgba(0,0,0,.2); }
+.s-cartao .tt { position: static; font-size: 40px; color: var(--preto); }
+.s-cartao .rot { font-weight: 900; font-size: 18px; letter-spacing: .16em; text-transform: uppercase; color: var(--preto); opacity: .7; margin-top: 10px; }
+.s-cartao .ct { font-weight: 700; font-size: 26px; line-height: 1.35; color: var(--preto); }
+
+/* 07 */
+.s-diagonal .diag { position: absolute; background: var(--laranja); z-index: 0; }
+.s-diagonal .d1 { left: 380px; top: 470px; width: 900px; height: 420px; transform: skewY(-24deg); }
+.s-diagonal .d2 { left: -100px; top: 1000px; width: 1300px; height: 80px; background: var(--preto); transform: skewY(-24deg); }
+.s-diagonal .camada.fig { z-index: 2; }
+.s-diagonal .q7 { left: 76px; top: 170px; }
+.s-diagonal .tt { left: 76px; top: 222px; font-size: 64px; color: var(--preto); }
+.s-diagonal .sub { left: 76px; top: 470px; font-size: 21px; }
+.s-diagonal .logo-base .logo { filter: invert(1) brightness(2); }
+.s-diagonal .nota { position: absolute; right: 76px; top: 190px; text-align: right; font-weight: 700; font-size: 22px; line-height: 1.3; color: var(--preto); z-index: 5; }
+.s-diagonal .nota b { color: var(--laranja); }
+
+/* 08 */
+.s-engrenagem .rot { position: absolute; left: 0; right: 0; top: 290px; text-align: center; font-weight: 900; font-size: 20px; letter-spacing: .5em; text-transform: uppercase; color: var(--laranja); z-index: 5; }
+.s-engrenagem .tt { left: 0; right: 0; top: 350px; text-align: center; font-size: 104px; color: var(--gelo); text-shadow: 0 12px 40px rgba(0,0,0,.7); }
+.s-engrenagem .sub { left: 0; right: 0; top: 740px; text-align: center; color: var(--gelo); text-shadow: 0 2px 14px rgba(0,0,0,.9); }
+
+/* 09 */
+.s-final .forma { position: absolute; background: var(--laranja); z-index: 0; }
+.s-final .f1 { left: 420px; top: 560px; width: 760px; height: 300px; transform: skewY(-18deg); }
+.s-final .f2 { left: 740px; top: 160px; width: 260px; height: 260px; border-radius: 50%; background: transparent; border: 30px solid var(--laranja); }
+.s-final .q9 { left: 76px; top: 840px; }
+.s-final .tt { left: 76px; top: 890px; font-size: 54px; color: var(--preto); }
+.s-final .sub { left: 76px; top: 1030px; font-size: 21px; }
+.s-final .pilula.cta { left: 76px; top: 1150px; }

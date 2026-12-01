@@ -1,0 +1,79 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · ~cinza~ · [tarja laranja] · {vazado} · ((contornado)) · **negrito**",
+  "titulo_prancha": "IA NO DIA A DIA",
+  "rodape": {"esquerda": "↗ link na bio", "direita": "@folego.digital"},
+  "slides": [
+    {
+      "id": "01",
+      "layout": "capa",
+      "titulo_pequeno": "SEU CONCORRENTE",
+      "titulo": "JÁ USA *IA.*",
+      "tarja": "E você ainda faz tudo à mão?",
+      "pilula": "Veja as 6 tarefas →"
+    },
+    {
+      "id": "02",
+      "layout": "notebook",
+      "titulo": "*6* TAREFAS\nQUE A IA\n*JÁ FAZ.*",
+      "texto": "Sem trocar sua equipe. Sem projeto de seis meses.\nSalve para mostrar ao seu sócio.",
+      "painel": {"titulo": "Tarefas automáticas", "itens": ["Atendimento", "Agenda", "Pedidos"]}
+    },
+    {
+      "id": "03",
+      "layout": "cena",
+      "variante": "robo",
+      "numero": "01",
+      "titulo": "RESPONDER\nO ((WHATSAPP))",
+      "texto": "Dúvidas repetidas respondidas na hora,\naté de madrugada. O resto vai para a equipe.",
+      "pilulas": ["Responde 24h", "Chama a equipe"]
+    },
+    {
+      "id": "04",
+      "layout": "cena",
+      "variante": "foguete",
+      "numero": "02",
+      "titulo": "AGENDAR SEM\nVAI E VEM",
+      "texto": "O cliente escolhe o horário sozinho\ne recebe lembrete. Menos falta, menos ligação.",
+      "etiquetas": ["lembrete", "confirmado"]
+    },
+    {
+      "id": "05",
+      "layout": "cena",
+      "variante": "monitores",
+      "numero": "03",
+      "titulo": "ORGANIZAR\nOS PEDIDOS",
+      "texto": "Do WhatsApp para a planilha e o estoque,\nsem copiar e colar.",
+      "pilulas": ["WhatsApp", "Planilha", "Pix", "Estoque"]
+    },
+    {
+      "id": "06",
+      "layout": "feixe",
+      "numero": "04",
+      "titulo": "*POSTS.*\nE-MAILS.\nPROPOSTAS.",
+      "texto": "A IA escreve o [primeiro rascunho].\nVocê revisa e [assina embaixo]."
+    },
+    {
+      "id": "07",
+      "layout": "visor",
+      "numero": "05",
+      "titulo": "[RESUME] A REUNIÃO.\n[LÊ] AS AVALIAÇÕES.\nSÓ O QUE IMPORTA.",
+      "pilula": "Ganhe horas na semana"
+    },
+    {
+      "id": "08",
+      "layout": "cena",
+      "variante": "montanha",
+      "numero": "06",
+      "titulo": "AVISAR O QUE\nESTÁ PARADO",
+      "texto": "Estoque acabando, cliente sumido, boleto vencendo:\nvocê fica sabendo antes de virar problema."
+    },
+    {
+      "id": "09",
+      "layout": "final",
+      "titulo": "QUAL DELAS\nCOMEÇA AMANHÃ?",
+      "tarjas": ["Mapear.", "Automatizar.", "Medir."],
+      "selo": "sem\ncomplicação",
+      "pilula": "Diagnóstico grátis no link da bio"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+/* Carrossel 10 · composição (ref. R10). Medidas no slide de 1080 × 1350. O vermelho virou Laranja Fôlego. */
+
+.c10.laranja { background: #D04A06; }
+.c10 .camada.fig { z-index: 1; }
+.c10 .simbolo { position: absolute; left: 70px; top: 60px; height: 58px; z-index: 8; }
+.c10 .nome { position: absolute; right: 70px; top: 62px; text-align: right; font-weight: 700; font-size: 20px; line-height: 1.15; color: var(--gelo); z-index: 8; }
+.c10 .iniciais { position: absolute; left: -40px; bottom: -120px; font-family: var(--f-titulo); font-size: 620px; line-height: .8; color: rgba(255,255,255,.07); z-index: 0; }
+.c10 .linhas { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.c10 .linhas i { position: absolute; background: rgba(255,255,255,.32); }
+.c10.escuro .linhas i { background: rgba(255,89,17,.55); }
+.c10 .linhas .v1 { top: 0; bottom: 0; left: 40px; width: 1.5px; }
+.c10 .linhas .v2 { top: 0; bottom: 0; right: 40px; width: 1.5px; }
+.c10 .linhas .h1 { left: 0; right: 0; top: 150px; height: 1.5px; }
+.c10 .titulo { z-index: 5; color: var(--gelo); }
+.c10 .titulo .acento { color: var(--preto); }
+.c10.escuro .titulo .acento { color: var(--laranja); }
+.c10 .canto-esq, .c10 .canto-dir, .c10 .canto-dir-meio { position: absolute; font-size: 21px; line-height: 1.4; color: var(--gelo); z-index: 6; }
+.c10 .canto-esq { left: 76px; bottom: 90px; }
+.c10 .canto-dir { right: 76px; bottom: 90px; text-align: right; }
+.c10 .canto-esq b, .c10 .canto-dir b { font-weight: 900; font-size: 26px; }
+.c10 .pequeno { position: absolute; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 26px; line-height: 1.35; color: var(--gelo); z-index: 6; }
+
+/* 01 */
+.s-abertura .pequeno { top: 930px; left: auto; right: 76px; text-align: right; font-size: 21px; font-weight: 400; }
+.s-abertura .tt { right: 76px; top: 700px; text-align: right; font-size: 92px; }
+.s-abertura .canto-esq { bottom: 120px; }
+
+/* 02 */
+.s-corrida .tt { left: 0; right: 0; top: 190px; text-align: center; font-size: 104px; }
+.s-corrida .espacado { position: absolute; left: 0; right: 0; top: 420px; text-align: center; font-weight: 400; font-size: 34px; letter-spacing: .3em; color: var(--gelo); z-index: 6; }
+.s-corrida .canto-dir-meio { right: 76px; top: 560px; text-align: right; }
+
+/* 03 */
+.s-rei .pilha { position: absolute; left: 0; right: 0; top: 900px; display: flex; flex-direction: column; align-items: center; gap: 18px; z-index: 6; }
+.s-rei .l1 { font-weight: 900; font-size: 46px; letter-spacing: .28em; color: var(--gelo); }
+.s-rei .tj { font-family: var(--f-titulo); font-size: 70px; line-height: 1; padding: 14px 28px 8px; background: var(--gelo); color: var(--laranja); }
+.s-rei .l2 { font-family: var(--f-titulo); font-size: 76px; line-height: 1; color: var(--gelo); text-shadow: 0 8px 30px rgba(0,0,0,.35); }
+
+/* 04 */
+.s-multidao .sombra { position: absolute; inset: 0; z-index: 2; background: linear-gradient(transparent 45%, rgba(0,0,0,.85) 80%); }
+.s-multidao .pequeno { top: 930px; }
+.s-multidao .tt { left: 0; right: 0; top: 980px; text-align: center; font-size: 124px; }
+.s-multidao .frase { position: absolute; left: 0; right: 0; top: 1150px; text-align: center; font-weight: 700; font-size: 26px; line-height: 1.35; color: var(--gelo); z-index: 6; }
+
+/* 05 */
+.s-barco .pequeno { top: 200px; font-weight: 900; letter-spacing: .3em; text-transform: uppercase; font-size: 22px; color: var(--laranja); }
+.s-barco .tt { left: 0; right: 0; top: 250px; text-align: center; font-size: 96px; }
+.s-barco .canto-esq { bottom: 100px; color: var(--areia); }
+
+/* 06 */
+.s-check .tt { left: 0; right: 0; top: 300px; text-align: center; font-size: 158px; line-height: .95; color: var(--laranja); z-index: 0; }
+.s-check .tt .acento { color: var(--laranja-escuro); }
+.s-check .camada.fig { z-index: 2; }
+.s-check .frase { position: absolute; left: 0; right: 0; top: 1010px; text-align: center; font-weight: 700; font-size: 26px; line-height: 1.4; color: var(--gelo); z-index: 6; }
+.s-check .pilula.cta { left: 50%; transform: translateX(-50%); top: 1136px; background: transparent; color: var(--gelo); border: 3px solid var(--laranja); }
+
+/* 07 */
+.s-aguia .mini-tarja { position: absolute; left: 76px; top: 220px; padding: 6px 14px; background: var(--gelo); color: var(--laranja); font-weight: 900; font-size: 20px; letter-spacing: .16em; text-transform: uppercase; z-index: 6; }
+.s-aguia .tt { left: 76px; top: 270px; font-size: 92px; }
+.s-aguia .faixa-tarja { position: absolute; left: 76px; top: 390px; padding: 8px 16px; background: var(--preto); color: var(--gelo); font-weight: 700; font-size: 26px; z-index: 6; }
+.s-aguia .canto-esq { bottom: 100px; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+
+/* 08 */
+.s-camaleao .palavra { position: absolute; font-family: var(--f-titulo); font-size: 58px; line-height: 1; padding: 12px 22px 6px; z-index: 6; }
+.s-camaleao .w1 { left: 90px; top: 240px; background: var(--gelo); color: var(--laranja); transform: rotate(-4deg); }
+.s-camaleao .w2 { left: 470px; top: 200px; background: var(--preto); color: var(--gelo); transform: rotate(3deg); }
+.s-camaleao .w3 { left: 330px; top: 340px; background: var(--gelo); color: var(--preto); transform: rotate(-2deg); }
+.s-camaleao .canto-esq { bottom: 110px; }
+.s-camaleao .canto-dir { bottom: 110px; }
+
+/* 09 */
+.s-preguica .tt { left: 0; right: 0; top: 160px; text-align: center; font-size: 100px; }
+.s-preguica .subt { position: absolute; left: 0; right: 0; top: 384px; text-align: center; font-weight: 900; font-size: 32px; color: var(--gelo); z-index: 6; }
+.s-preguica .canto-esq { bottom: 180px; font-size: 21px; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.s-preguica .pilula.cta { left: 76px; bottom: 80px; }
+
+/* degradê na base para o texto sobre a foto (07 e 09) */
+.s-aguia::after, .s-preguica::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 460px; z-index: 2; background: linear-gradient(transparent, rgba(60,14,0,.82) 70%); }

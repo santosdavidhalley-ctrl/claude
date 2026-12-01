@@ -1,0 +1,69 @@
+{
+  "_como_editar": "Troque só o que está entre aspas. \\n quebra linha · *laranja* · [tarja] · **negrito**",
+  "titulo_prancha": "GOOGLE NA SUA CIDADE",
+  "nome": "Fôlego\nDigital",
+  "iniciais": "FD",
+  "slides": [
+    {
+      "id": "01",
+      "layout": "abertura",
+      "titulo": "QUEM\nAPARECE?",
+      "pequeno": "Procuraram “seu serviço + sua cidade”\nno Google agora mesmo.",
+      "texto": "**Fôlego Digital**\nSe não é você no topo, é o seu\nconcorrente que recebe a ligação.",
+      "rodape": "Arraste: 4 passos para\naparecer no mapa."
+    },
+    {
+      "id": "02",
+      "layout": "corrida",
+      "titulo": "BUSCOU,\n*LIGOU.*",
+      "subtitulo": "QUEM APARECE, VENDE",
+      "texto": "Na busca local, o cliente decide\nrápido: liga para quem aparece\nprimeiro e passa confiança.",
+      "rodape": "Por isso o Perfil da Empresa\nno Google vale tanto."
+    },
+    {"id": "03", "layout": "rei", "linha1": "SEJA A", "tarja": "PRIMEIRA OPÇÃO", "linha2": "DA SUA CIDADE"},
+    {
+      "id": "04",
+      "layout": "multidao",
+      "pequeno": "No mapa, todo mundo parece igual.",
+      "titulo": "*DESTAQUE*",
+      "texto": "O que separa você dos outros\nsão detalhes que o Google mostra."
+    },
+    {
+      "id": "05",
+      "layout": "barco",
+      "pequeno": "Passo 01",
+      "titulo": "PERFIL\n*COMPLETO.*",
+      "texto": "Categoria certa, descrição clara,\nserviços e área de atendimento.\nPerfil pela metade fica para trás."
+    },
+    {
+      "id": "06",
+      "layout": "check",
+      "titulo": "DADOS\n*CERTOS*",
+      "texto": "Passo 02: endereço, telefone e horário\niguais no Google, no site e no Instagram.",
+      "pilula": "Confira hoje"
+    },
+    {
+      "id": "07",
+      "layout": "aguia",
+      "pequeno": "Passo 03",
+      "titulo": "FOTOS REAIS.",
+      "faixa": "Toda semana, não só na inauguração.",
+      "texto": "Fachada, equipe, produto e ambiente:\nquem vê antes, chega mais seguro."
+    },
+    {
+      "id": "08",
+      "layout": "camaleao",
+      "palavras": ["Peça.", "Responda.", "Repita."],
+      "texto": "Passo 04: peça avaliação a cada\ncliente satisfeito e responda todas,\naté as negativas.",
+      "rodape": "Avaliação nova e respondida\nmostra empresa viva."
+    },
+    {
+      "id": "09",
+      "layout": "preguica",
+      "titulo": "VOCÊ\n*DESCANSA.*",
+      "subtitulo": "A gente cuida do seu Google.",
+      "texto": "Revisamos o seu Perfil da Empresa no Google\nde graça e mostramos o que falta para aparecer.",
+      "pilula": "Revisão grátis · link na bio"
+    }
+  ]
+}
