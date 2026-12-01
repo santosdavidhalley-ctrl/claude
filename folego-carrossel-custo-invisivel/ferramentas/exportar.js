@@ -3,6 +3,7 @@
    Uso (na pasta do projeto):
      node ferramentas/exportar.js            → export/slide-01.png … slide-09.png (2160 × 2700)
      node ferramentas/exportar.js --escala 1 → 1080 × 1350
+     node ferramentas/exportar.js --slide 7  → só o slide 7
      node ferramentas/exportar.js --servir   → só abre o servidor: http://localhost:4321/estrutura/carrossel.html
 
    Precisa de Node 18+ e do Playwright com Chromium (npm i -D playwright && npx playwright install chromium). */
@@ -34,7 +35,8 @@ servidor.listen(PORTA, async () => {
   const saida = path.join(RAIZ, 'export');
   fs.mkdirSync(saida, { recursive: true });
   const relatorio = { gerado_em: new Date().toISOString(), escala, tamanho_px: `${1080 * escala}×${1350 * escala}`, slides: [] };
-  for (const s of textos.slides) {
+  const so = args.includes('--slide') ? args[args.indexOf('--slide') + 1].padStart(2, '0') : null;
+  for (const s of textos.slides.filter((x) => !so || x.id === so)) {
     await pagina.goto(`${base}?slide=${s.id}&exportar=1`);
     await pagina.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 30000 });
     await pagina.waitForTimeout(150);
@@ -45,6 +47,7 @@ servidor.listen(PORTA, async () => {
     const avisos = [...(info.avisos || []), ...(info.gerais || [])];
     console.log(`slide ${s.id} (${s.layout}) → ${path.relative(RAIZ, destino)}${avisos.length ? '\n   ⚠ ' + avisos.join('\n   ⚠ ') : '  ✓'}`);
   }
+  if (so) { await navegador.close(); servidor.close(); return; }
   // prancha 3 × 3 no formato da referência
   const prancha = await navegador.newPage({ viewport: { width: 736, height: 920 }, deviceScaleFactor: 2 });
   await prancha.goto(`http://localhost:${PORTA}/estrutura/grade.html`);

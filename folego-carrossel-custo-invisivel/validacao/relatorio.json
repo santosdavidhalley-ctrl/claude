@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T00:19:50.734Z",
+  "gerado_em": "2026-12-01T00:34:55.018Z",
   "escala": 2,
   "tamanho_px": "2160×2700",
   "slides": [
@@ -112,6 +112,11 @@
       "imagens": [
         {
           "arquivo": "images/s07-equipe-movimento.png",
+          "ok": true,
+          "px": "1024×1280"
+        },
+        {
+          "arquivo": "images/s07-equipe-movimento-frente.png",
           "ok": true,
           "px": "1024×1280"
         }

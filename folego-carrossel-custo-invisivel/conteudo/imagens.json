@@ -84,9 +84,16 @@
   "07": {
     "foto": {
       "arquivo": "assets/images/s07-equipe-movimento.png",
-      "x": 0,
+      "x": -43,
       "y": 0,
-      "largura": 1080
+      "largura": 1166
+    },
+    "frente": {
+      "arquivo": "assets/images/s07-equipe-movimento-frente.png",
+      "x": -43,
+      "y": 0,
+      "largura": 1166,
+      "_nota": "pessoas recortadas da foto (ferramentas/recortar-pessoas.py), na mesma posição e tamanho da foto: ficam na frente da frase de cima. Se trocar a foto, gere de novo ou apague este item."
     }
   },
   "08": {

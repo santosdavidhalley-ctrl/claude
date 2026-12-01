@@ -2,8 +2,8 @@
   {
     "slide": "01",
     "layout": "capa-digital",
-    "massas": 0.71,
-    "laranja": 0.3,
+    "massas": 0.69,
+    "laranja": 0.2,
     "tema_referencia": "escuro",
     "tema_folego": "escuro",
     "tema": 1
@@ -29,7 +29,7 @@
   {
     "slide": "04",
     "layout": "celular-bolhas",
-    "massas": 0.86,
+    "massas": 0.88,
     "laranja": 0.45,
     "tema_referencia": "escuro",
     "tema_folego": "escuro",
@@ -47,8 +47,8 @@
   {
     "slide": "06",
     "layout": "bolhas-numero",
-    "massas": 0.7,
-    "laranja": 0.46,
+    "massas": 0.73,
+    "laranja": 0.47,
     "tema_referencia": "escuro",
     "tema_folego": "escuro",
     "tema": 1
@@ -56,8 +56,8 @@
   {
     "slide": "07",
     "layout": "foto-dividida",
-    "massas": 0.34,
-    "laranja": 0.54,
+    "massas": 0.29,
+    "laranja": 0.51,
     "tema_referencia": "foto laranja",
     "tema_folego": "foto laranja",
     "tema": 1

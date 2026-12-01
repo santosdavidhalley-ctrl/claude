@@ -86,12 +86,16 @@
         <p class="rodape">${h.esc(t.rodape)}</p>
       </section>`,
 
-    // 07 · foto cheia, título dividido em diagonal (ref. 7)
+    // 07 · foto cheia, título dividido em diagonal (ref. 7), com profundidade:
+    //      a frase de cima passa atrás das pessoas (camada 'frente' = pessoas recortadas)
+    //      e a de baixo fica na frente de tudo
     'foto-dividida': (t, im, h) => `
       <section class="slide escuro s-foto-dividida">
-        ${h.camada(im.foto, 'cheia')}
-        <div class="meta">${logo('foto', h.raiz)}<span class="rotulo">${h.esc(t.rotulo)}</span></div>
+        ${h.camada(im.foto)}
         ${h.titulo(t.titulo_topo, 'topo')}
+        ${h.camada(im.frente, 'frente-pessoas')}
+        <div class="atmosfera" aria-hidden="true"></div>
+        <div class="meta">${logo('foto', h.raiz)}<span class="rotulo">${h.esc(t.rotulo)}</span></div>
         ${h.titulo(t.titulo_base, 'base')}
       </section>`,
 

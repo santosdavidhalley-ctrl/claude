@@ -18,7 +18,7 @@ terceiros e traz logos de outras marcas.
 | Título | grotesca regular, caixa alta, 2 a 4 linhas, entrelinha ≈ 1,0 | Climate Crisis, caixa alta, entrelinha 1,04 |
 | Destaque | palavras em laranja dentro do título branco ou preto | `*palavra*` no texto vira laranja Fôlego |
 | Texto de apoio | grotesca leve, cinza, ≈ 40% do tamanho do título | Lato 400, cinza suave (#56564F no claro, #8E8E86 no escuro) |
-| Paleta | preto quase puro, branco, laranja ≈ #FF7313 | Preto #1E1E1E, Branco Gelo #F6F6F6, Laranja Fôlego #FF5911, Cinza Areia #E5E5DA |
+| Paleta | preto puro no fundo, branco, laranja ≈ #FF7313 | fundo dos slides escuros em preto puro (#000), como na referência; Laranja Fôlego #FF5911, Branco Gelo #F6F6F6 e Cinza Areia #E5E5DA; o Preto #1E1E1E da marca fica para textos e detalhes |
 | Objeto principal | um só por post, grande, no centro (render 3D ou foto em tom laranja) | mantido, com objetos novos ligados ao tema |
 | Textura de fundo | grade quadrada, malha ondulada, linhas finas com cruzes, brilho laranja | todas redesenhadas em vetor (`ferramentas/gerar-graficos.py`) ou CSS |
 | Ritmo da sequência | escuro · foto · claro / escuro · claro · escuro / foto · escuro · claro | igual |
@@ -60,7 +60,7 @@ terceiros e traz logos de outras marcas.
 
 ### Post 7 → Slide 07 · `foto-dividida`
 - **Referência:** foto cheia laranja com pessoas andando em movimento; título partido: duas linhas em cima à esquerda, duas embaixo à direita.
-- **Fôlego:** foto nova (equipe andando apressada com papéis e notebook). Título: "E ISSO É UMA TAREFA. / QUANTAS SUA EQUIPE REPETE?".
+- **Fôlego:** foto nova (equipe andando apressada com papéis e notebook). Título: "E ISSO É UMA TAREFA. / QUANTAS SUA EQUIPE REPETE?". Ganhou **profundidade**: as pessoas são recortadas numa camada própria, a frase de cima passa atrás delas (com a segunda linha em degrau, como no post 4, para não sumir atrás da primeira cabeça) e a frase de baixo fica na frente, cobrindo os pés.
 
 ### Post 8 → Slide 08 · `malha-formula`
 - **Referência:** fundo preto com malha ondulada; título de duas linhas no topo, com um "X" laranja abrindo a segunda; quatro logos laranja de parceiros na base.

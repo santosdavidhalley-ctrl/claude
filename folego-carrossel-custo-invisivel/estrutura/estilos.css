@@ -21,7 +21,9 @@
   --linha-clara: #E0E0D6;
   /* derivados para fundos escuros */
   --suave-escuro: #8E8E86;
-  --linha-escura: #333333;
+  --linha-escura: #262626;
+  /* fundo dos slides escuros: preto puro, como na referência (o Preto #1E1E1E da marca fica para textos e detalhes) */
+  --fundo-escuro: #000000;
   --f-titulo: 'Climate Crisis', 'Arial Black', sans-serif;
   --f-texto: 'Lato', 'Helvetica Neue', Arial, sans-serif;
   /* grade da referência */
@@ -36,7 +38,7 @@ body { font-family: var(--f-texto); -webkit-font-smoothing: antialiased; }
 body.exportar #palco { padding: 0; gap: 0; }
 
 .slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; isolation: isolate; }
-.slide.escuro { background: var(--preto); color: var(--gelo); }
+.slide.escuro { background: var(--fundo-escuro); color: var(--gelo); }
 .slide.claro { background: var(--gelo); color: var(--preto); }
 
 /* ---------- camadas de imagem ---------- */
@@ -102,7 +104,7 @@ body.exportar #palco { padding: 0; gap: 0; }
 /* =========================================================================
    04 · CELULAR + BOLHAS  (ref. 4: título em degrau, mão com celular, 3 avisos)
    ========================================================================= */
-.s-celular-bolhas { background: #070201; }
+.s-celular-bolhas { background: var(--fundo-escuro); }
 .s-celular-bolhas .colunas { position: absolute; inset: 0; z-index: 1; background:
   linear-gradient(90deg, transparent 75px, rgba(255,255,255,.06) 75px 76.5px, transparent 76.5px 1003px, rgba(255,255,255,.06) 1003px 1004.5px, transparent 1004.5px); }
 .s-celular-bolhas .meta .rotulo { color: var(--laranja); }
@@ -142,7 +144,7 @@ body.exportar #palco { padding: 0; gap: 0; }
 .moldura b { position: absolute; background: var(--linha-escura); }
 .moldura .h { left: 0; right: 0; height: 1.5px; background: linear-gradient(90deg, var(--linha-escura) calc(50% - 170px), transparent calc(50% - 170px) calc(50% + 170px), var(--linha-escura) calc(50% + 170px)); }
 .moldura .v { top: 0; bottom: 0; width: 1.5px; }
-.moldura .ponto { width: 8px; height: 8px; border-radius: 50%; background: #5A5A55; transform: translate(-50%, -50%); }
+.moldura .ponto { width: 8px; height: 8px; border-radius: 50%; background: #4A4A46; transform: translate(-50%, -50%); }
 .s-bolhas-numero .meta { top: 126px; justify-content: center; gap: 16px; }
 .s-bolhas-numero .meta .logo { height: 22px; }
 .s-bolhas-numero .meta .rotulo { color: var(--laranja); }
@@ -162,13 +164,22 @@ body.exportar #palco { padding: 0; gap: 0; }
 /* =========================================================================
    07 · FOTO DIVIDIDA  (ref. 7: título no topo à esquerda e na base à direita)
    ========================================================================= */
-.s-foto-dividida::after { content: ''; position: absolute; inset: 0; z-index: 1;
+/* profundidade, de trás para a frente:
+   foto (0) → frase de cima (1) → pessoas recortadas (2) → luz da cena (3) → frase de baixo (4) */
+.s-foto-dividida .camada { z-index: 0; }
+.s-foto-dividida .camada.frente-pessoas { z-index: 2; }
+.s-foto-dividida .atmosfera { position: absolute; inset: 0; z-index: 3; pointer-events: none;
   background: radial-gradient(ellipse 46% 34% at 50% 44%, rgba(255,150,70,.32), transparent 72%),
               linear-gradient(rgba(40,10,0,.3), transparent 26%, transparent 58%, rgba(34,9,0,.62) 86%, rgba(30,8,0,.72)); }
 .s-foto-dividida .meta .rotulo { color: var(--gelo); }
-.s-foto-dividida .titulo { font-size: 76px; color: var(--gelo); z-index: 2; }
-.s-foto-dividida .topo { left: var(--m); top: 226px; }
-.s-foto-dividida .base { right: var(--m); top: 1040px; text-align: right; }
+.s-foto-dividida .titulo { color: var(--gelo); }
+/* atrás das pessoas: a 2ª linha entra em degrau (como no slide 04) para começar depois da
+   primeira cabeça e passar atrás das outras três, que cobrem só a base das letras */
+.s-foto-dividida .topo { left: var(--m); top: 217px; font-size: 72px; z-index: 1; }
+.s-foto-dividida .topo .ln:nth-child(2) { padding-left: 174px; }
+/* na frente: sobe até cobrir os pés, para a sobreposição ficar visível */
+.s-foto-dividida .base { right: var(--m); top: 1030px; font-size: 76px; text-align: right; z-index: 4;
+  text-shadow: 0 16px 36px rgba(25,6,0,.45); }                                              /* na frente */
 
 /* =========================================================================
    08 · MALHA + FÓRMULA  (ref. 8: malha ondulada, título no topo, 4 marcas na base)

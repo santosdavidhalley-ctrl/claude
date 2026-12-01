@@ -44,6 +44,7 @@ estrutura/           a parte visual (não precisa mexer para trocar conteúdo)
 ferramentas/
   exportar.js          gera os PNGs e o relatório de validação
   validar.py           compara com a referência
+  recortar-pessoas.py  recorta as pessoas da foto do slide 07 (camada da frente)
   gerar-graficos.py    redesenha digital, grade e malha
 export/              ★ resultado: slide-01.png … slide-09.png (2160 × 2700) e grade-3x3.png
 docs/
@@ -70,6 +71,7 @@ Coloque a nova imagem em `assets/images/` e mude o `arquivo` do slide em `conteu
 - `desvanecer.topo` funde a borda de cima da foto com o fundo.
 - `face_tecla` (slide 05) são os 4 cantos da face da tecla na imagem original: o rótulo "×52" é encaixado ali em perspectiva. Se trocar a foto da tecla, meça os 4 cantos novos.
 - No slide 09, `"x": "auto"` centraliza a garra no vão entre as duas palavras da linha 1.
+- No slide 07, `frente` é a mesma foto só com as pessoas (fundo transparente), na mesma posição e tamanho da foto: é ela que deixa a frase de cima **atrás** das pessoas. Se trocar a foto, rode `python3 ferramentas/recortar-pessoas.py nova-foto.png assets/images/nova-foto-frente.png` (funciona bem com fundo de uma cor só e saturado) ou apague o item `frente` para a frase voltar a ficar por cima. O degrau da segunda linha e a altura das frases ficam em `.s-foto-dividida` (`estrutura/estilos.css`).
 
 ## Como gerar os PNGs
 
@@ -78,6 +80,7 @@ Precisa de Node 18+ e do Playwright com Chromium (`npm i -D playwright && npx pl
 ```bash
 node ferramentas/exportar.js              # export/slide-NN.png em 2160 × 2700 + prancha + relatório
 node ferramentas/exportar.js --escala 1   # 1080 × 1350
+node ferramentas/exportar.js --slide 7    # só um slide
 node ferramentas/exportar.js --servir     # pré-visualizar no navegador: http://localhost:4321/estrutura/carrossel.html
                                           # (?slide=3 mostra um slide só)
 python3 ferramentas/validar.py ref.jpg    # compara com a referência (precisa de Pillow e NumPy)

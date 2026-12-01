@@ -7,7 +7,7 @@ import math, random, re, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / 'assets' / 'graficos'
-LARANJA, LINHA = '#FF5911', '#303030'
+LARANJA, LINHA = '#FF5911', '#1C1C1C'  # linhas quase apagadas sobre o preto, como na referência
 
 
 def caminho(pts):
@@ -90,5 +90,5 @@ def grade(W, H, passo, amp, ondas, cor, largura, semente, titulo):
 SAIDA.mkdir(parents=True, exist_ok=True)
 (SAIDA / 's01-digital-asterisco.svg').write_text(digital())
 (SAIDA / 's01-grade-escura.svg').write_text(grade(1080, 1350, 90, 9, 1.2, LINHA, 1.6, 3, 'Grade escura levemente torcida'))
-(SAIDA / 's08-malha-ondulada.svg').write_text(grade(1080, 1350, 76, 44, 1.3, '#323232', 2, 11, 'Malha ondulada'))
+(SAIDA / 's08-malha-ondulada.svg').write_text(grade(1080, 1350, 76, 44, 1.3, '#232323', 2, 11, 'Malha ondulada'))
 print('ok:', ', '.join(p.name for p in sorted(SAIDA.glob('*.svg'))))
