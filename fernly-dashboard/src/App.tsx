@@ -1,5 +1,5 @@
-import FernlyDemo from "@/components/fernly-demo"
+import FolegoDashboard from "@/components/ui/folego-dashboard"
 
 export default function App() {
-  return <FernlyDemo />
+  return <FolegoDashboard />
 }
